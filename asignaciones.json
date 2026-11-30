@@ -302,5 +302,21 @@
     "unds": 9,
     "n_orden": 0,
     "timestamp": "2026-11-30T07:00:39.110Z"
+  },
+  {
+    "placa": "ATB831",
+    "familia": "D",
+    "picador": "GONZALES PACAYA, DANIEL ADRIANO",
+    "nombre": "GONZALES PACAYA, DANIEL ADRIANO",
+    "controlador": "0",
+    "kg": 191.43,
+    "kg_regular": 191.43,
+    "zona": "C",
+    "material": "1003343",
+    "denominacion": "YOFRESH LECH FERMENTADA 320G PQX6 FRESA",
+    "cajas": 23,
+    "unds": 27,
+    "n_orden": 0,
+    "timestamp": "2026-11-30T07:07:05.246Z"
   }
 ]
