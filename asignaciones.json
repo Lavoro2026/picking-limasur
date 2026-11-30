@@ -382,5 +382,21 @@
     "unds": 89,
     "n_orden": 0,
     "timestamp": "2026-11-30T07:36:03.707Z"
+  },
+  {
+    "placa": "ATB831",
+    "familia": "F",
+    "picador": "ROLDAM QUICCEÑA, JOSE ANTONIO",
+    "nombre": "ROLDAM QUICCEÑA, JOSE ANTONIO",
+    "controlador": "0",
+    "kg": 96.03,
+    "kg_regular": 96.03,
+    "zona": "C",
+    "material": "1003107",
+    "denominacion": "GLORIA YOG.PAR.DESC.VAINILLA X180GX24U",
+    "cajas": 20,
+    "unds": 103,
+    "n_orden": 0,
+    "timestamp": "2026-11-30T07:45:31.267Z"
   }
 ]
