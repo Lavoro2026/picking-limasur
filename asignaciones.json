@@ -398,5 +398,21 @@
     "unds": 103,
     "n_orden": 0,
     "timestamp": "2026-11-30T07:45:31.267Z"
+  },
+  {
+    "placa": "ASA790",
+    "familia": "F",
+    "picador": "ROLDAM QUICCEÑA, JOSE ANTONIO",
+    "nombre": "ROLDAM QUICCEÑA, JOSE ANTONIO",
+    "controlador": "0",
+    "kg": 124.96,
+    "kg_regular": 124.96,
+    "zona": "C",
+    "material": "1004551",
+    "denominacion": "GLORIA CREMA DE LECHE UHTX200ML TTSX24UN",
+    "cajas": 24,
+    "unds": 122,
+    "n_orden": 0,
+    "timestamp": "2026-11-30T07:59:16.760Z"
   }
 ]
