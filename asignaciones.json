@@ -190,5 +190,21 @@
     "unds": 24,
     "n_orden": 0,
     "timestamp": "2026-11-30T06:12:04.625Z"
+  },
+  {
+    "placa": "F3M892",
+    "familia": "D",
+    "picador": "GONZALES PACAYA, DANIEL ADRIANO",
+    "nombre": "GONZALES PACAYA, DANIEL ADRIANO",
+    "controlador": "0",
+    "kg": 1125.44,
+    "kg_regular": 126.82,
+    "zona": "B",
+    "material": "1033003",
+    "denominacion": "PRO POWER UHT 320ML CARAMEL MACCHIATO",
+    "cajas": 96,
+    "unds": 8,
+    "n_orden": 0,
+    "timestamp": "2026-11-30T06:24:00.618Z"
   }
 ]
