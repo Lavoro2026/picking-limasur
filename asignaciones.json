@@ -622,5 +622,21 @@
     "unds": 12,
     "n_orden": 0,
     "timestamp": "2026-11-30T09:41:15.172Z"
+  },
+  {
+    "placa": "D7L941",
+    "familia": "D",
+    "picador": "GONZALES PACAYA, DANIEL ADRIANO",
+    "nombre": "GONZALES PACAYA, DANIEL ADRIANO",
+    "controlador": "0",
+    "kg": 23.37,
+    "kg_regular": 23.37,
+    "zona": "E",
+    "material": "1005253",
+    "denominacion": "ARUBA REFRESCO GRANADILLA PUNCH 1.5 LX6U",
+    "cajas": 3,
+    "unds": 10,
+    "n_orden": 0,
+    "timestamp": "2026-11-30T09:41:26.812Z"
   }
 ]
