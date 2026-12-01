@@ -94,5 +94,21 @@
     "unds": 14,
     "n_orden": 0,
     "timestamp": "2026-12-01T06:33:38.302Z"
+  },
+  {
+    "placa": "ASA790",
+    "familia": "D",
+    "picador": "GONZALES PACAYA, DANIEL ADRIANO",
+    "nombre": "GONZALES PACAYA, DANIEL ADRIANO",
+    "controlador": "0",
+    "kg": 24.84,
+    "kg_regular": 24.84,
+    "zona": "B",
+    "material": "1005927",
+    "denominacion": "SHAKE UHT MOCACCINO 320 ML BOT PR",
+    "cajas": 4,
+    "unds": 27,
+    "n_orden": 0,
+    "timestamp": "2026-12-01T06:33:47.518Z"
   }
 ]
