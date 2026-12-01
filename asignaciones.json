@@ -382,5 +382,21 @@
     "unds": 215,
     "n_orden": 0,
     "timestamp": "2026-12-01T09:45:31.675Z"
+  },
+  {
+    "placa": "BKT838",
+    "familia": "F",
+    "picador": "ROLDAM QUICCEÑA, JOSE ANTONIO",
+    "nombre": "ROLDAM QUICCEÑA, JOSE ANTONIO",
+    "controlador": "0",
+    "kg": 72.08,
+    "kg_regular": 72.08,
+    "zona": "D",
+    "material": "1003105",
+    "denominacion": "GLORIA YOG.PAR.DESC.DURAZNO X180GX24U",
+    "cajas": 14,
+    "unds": 99,
+    "n_orden": 0,
+    "timestamp": "2026-12-01T09:45:39.813Z"
   }
 ]
