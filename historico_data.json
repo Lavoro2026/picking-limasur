@@ -12406,6 +12406,36 @@
       },
       "total_kg": 139568.93,
       "total_registros": 4986
+    },
+    "2026-11-29": {
+      "fecha": "29/11/2026",
+      "total_kg": 53115.39,
+      "total_kg_regular": 42053.51,
+      "total_cajas": 4894,
+      "total_pickers": 6,
+      "total_placas": 113,
+      "pickers": [
+        "TORRES CALDAS OSCAR RUBEN",
+        "GONZALES PACAYA, DANIEL ADRIANO",
+        "SANCHEZ ABANTO OSMAR",
+        "PARIONA BEDON, GUSTAVO LEONIDES",
+        "ROLDAM QUICCEÑA, JOSE ANTONIO",
+        "QUISPE HILARIO, JHONYFER TOWMLEE"
+      ],
+      "por_familia": {
+        "F": 2358.53,
+        "D": 3151.19,
+        "C": 28317.68,
+        "A": 8736.32,
+        "B": 10551.67
+      },
+      "por_almacen": {
+        "A": 10522.89,
+        "B": 12455.15,
+        "C": 11218.72,
+        "D": 8260.77,
+        "E": 10657.86
+      }
     }
   }
 }
