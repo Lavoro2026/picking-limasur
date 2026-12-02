@@ -62,5 +62,21 @@
     "unds": 263,
     "n_orden": 0,
     "timestamp": "2026-12-02T08:15:34.168Z"
+  },
+  {
+    "placa": "A5K897",
+    "familia": "B",
+    "picador": "MORALES CHUMPITAIZ, JUAN MAURICIO",
+    "nombre": "MORALES CHUMPITAIZ, JUAN MAURICIO",
+    "controlador": "0",
+    "kg": 585.09,
+    "kg_regular": 241.29,
+    "zona": "B",
+    "material": "3759",
+    "denominacion": "GLORIA LECHE CONDENSADA PD 200GR DOYPACK",
+    "cajas": 46,
+    "unds": 242,
+    "n_orden": 0,
+    "timestamp": "2026-12-02T08:15:51.252Z"
   }
 ]
