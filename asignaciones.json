@@ -606,5 +606,21 @@
     "unds": 18,
     "n_orden": 0,
     "timestamp": "2026-12-03T13:52:02.374Z"
+  },
+  {
+    "placa": "C1J747",
+    "familia": "C",
+    "picador": "SANCHEZ ABANTO OSMAR",
+    "nombre": "SANCHEZ ABANTO OSMAR",
+    "controlador": "0",
+    "kg": 2061.85,
+    "kg_regular": 996.24,
+    "zona": "E",
+    "material": "1004903",
+    "denominacion": "PURA VIDA AGUA DE MESA SIN GAS X 3L",
+    "cajas": 192,
+    "unds": 18,
+    "n_orden": 0,
+    "timestamp": "2026-12-03T13:52:19.269Z"
   }
 ]
