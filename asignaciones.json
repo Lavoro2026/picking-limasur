@@ -542,5 +542,21 @@
     "unds": 169,
     "n_orden": 0,
     "timestamp": "2026-12-03T11:07:33.546Z"
+  },
+  {
+    "placa": "ASM907",
+    "familia": "F",
+    "picador": "MORALES CHUMPITAIZ, JUAN MAURICIO",
+    "nombre": "MORALES CHUMPITAIZ, JUAN MAURICIO",
+    "controlador": "0",
+    "kg": 147.21,
+    "kg_regular": 147.21,
+    "zona": "E",
+    "material": "1003105",
+    "denominacion": "GLORIA YOG.PAR.DESC.DURAZNO X180GX24U",
+    "cajas": 31,
+    "unds": 183,
+    "n_orden": 0,
+    "timestamp": "2026-12-03T11:07:55.593Z"
   }
 ]
