@@ -574,5 +574,21 @@
     "unds": 206,
     "n_orden": 0,
     "timestamp": "2026-12-03T11:30:24.757Z"
+  },
+  {
+    "placa": "BVY737",
+    "familia": "C",
+    "picador": "SANCHEZ ABANTO OSMAR",
+    "nombre": "SANCHEZ ABANTO OSMAR",
+    "controlador": "0",
+    "kg": 2010,
+    "kg_regular": 0,
+    "zona": "F",
+    "material": "1005189",
+    "denominacion": "SAN MATEO AGUA SIN GAS 600ML X15UND",
+    "cajas": 200,
+    "unds": 0,
+    "n_orden": 0,
+    "timestamp": "2026-12-03T13:51:52.541Z"
   }
 ]
