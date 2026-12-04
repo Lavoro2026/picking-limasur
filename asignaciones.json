@@ -1534,5 +1534,21 @@
     "unds": 36,
     "n_orden": 0,
     "timestamp": "2026-12-04T02:54:54.007Z"
+  },
+  {
+    "placa": "ARD784",
+    "familia": "C",
+    "picador": "GONZALES PACAYA, DANIEL ADRIANO",
+    "nombre": "GONZALES PACAYA, DANIEL ADRIANO",
+    "controlador": "0",
+    "kg": 7479.75,
+    "kg_regular": 0,
+    "zona": "E",
+    "material": "1005189",
+    "denominacion": "SAN MATEO AGUA SIN GAS 600ML X15UND",
+    "cajas": 750,
+    "unds": 0,
+    "n_orden": 0,
+    "timestamp": "2026-12-04T02:55:00.292Z"
   }
 ]
