@@ -302,5 +302,21 @@
     "unds": 15,
     "n_orden": 0,
     "timestamp": "2026-12-04T22:44:29.492Z"
+  },
+  {
+    "placa": "D2H719",
+    "familia": "C",
+    "picador": "QUISPE HILARIO, JHONYFER TOWMLEE",
+    "nombre": "QUISPE HILARIO, JHONYFER TOWMLEE",
+    "controlador": "0",
+    "kg": 21.75,
+    "kg_regular": 21.75,
+    "zona": "F",
+    "material": "1005279",
+    "denominacion": "SAN MATEO AGUA CON GAS PET 600ML X15UND",
+    "cajas": 2,
+    "unds": 3,
+    "n_orden": 0,
+    "timestamp": "2026-12-04T22:44:40.783Z"
   }
 ]
