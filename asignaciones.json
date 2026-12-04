@@ -270,5 +270,21 @@
     "unds": 13,
     "n_orden": 0,
     "timestamp": "2026-12-04T22:44:10.161Z"
+  },
+  {
+    "placa": "F3M892",
+    "familia": "C",
+    "picador": "QUISPE HILARIO, JHONYFER TOWMLEE",
+    "nombre": "QUISPE HILARIO, JHONYFER TOWMLEE",
+    "controlador": "0",
+    "kg": 388.41,
+    "kg_regular": 388.41,
+    "zona": "F",
+    "material": "1004903",
+    "denominacion": "PURA VIDA AGUA DE MESA SIN GAS X 3L",
+    "cajas": 34,
+    "unds": 16,
+    "n_orden": 0,
+    "timestamp": "2026-12-04T22:44:21.503Z"
   }
 ]
