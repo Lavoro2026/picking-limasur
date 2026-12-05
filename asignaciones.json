@@ -94,5 +94,21 @@
     "unds": 13,
     "n_orden": 0,
     "timestamp": "2026-12-05T12:22:48.257Z"
+  },
+  {
+    "placa": "D9P934",
+    "familia": "D",
+    "picador": "GAMBOA GARCIA, JHON ALDO",
+    "nombre": "GAMBOA GARCIA, JHON ALDO",
+    "controlador": "0",
+    "kg": 43.52,
+    "kg_regular": 43.52,
+    "zona": "E",
+    "material": "1033003",
+    "denominacion": "PRO POWER UHT 320ML CARAMEL MACCHIATO",
+    "cajas": 3,
+    "unds": 2,
+    "n_orden": 0,
+    "timestamp": "2026-12-05T12:23:08.092Z"
   }
 ]
