@@ -638,5 +638,21 @@
     "unds": 244,
     "n_orden": 0,
     "timestamp": "2026-12-05T12:49:05.461Z"
+  },
+  {
+    "placa": "BKT838",
+    "familia": "B",
+    "picador": "SANCHEZ ABANTO OSMAR",
+    "nombre": "SANCHEZ ABANTO OSMAR",
+    "controlador": "0",
+    "kg": 347.16,
+    "kg_regular": 40.73,
+    "zona": "D",
+    "material": "1040069",
+    "denominacion": "GLORIA BEB DUR 1.5L TTS CJAX8U",
+    "cajas": 28,
+    "unds": 16,
+    "n_orden": 0,
+    "timestamp": "2026-12-05T12:49:31.546Z"
   }
 ]
