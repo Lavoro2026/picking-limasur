@@ -718,5 +718,21 @@
     "unds": 0,
     "n_orden": 0,
     "timestamp": "2026-12-07T10:20:49.054Z"
+  },
+  {
+    "placa": "F0R721",
+    "familia": "A",
+    "picador": "TORRES CALDAS OSCAR RUBEN",
+    "nombre": "TORRES CALDAS OSCAR RUBEN",
+    "controlador": "0",
+    "kg": 5826.41,
+    "kg_regular": 0,
+    "zona": "F",
+    "material": "1001273",
+    "denominacion": "GLORIA LECHE REC.ENTERA 390GR BANDEJX24U",
+    "cajas": 553,
+    "unds": 0,
+    "n_orden": 0,
+    "timestamp": "2026-12-07T10:21:09.466Z"
   }
 ]
