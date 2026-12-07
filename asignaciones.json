@@ -590,5 +590,21 @@
     "unds": 149,
     "n_orden": 0,
     "timestamp": "2026-12-07T10:19:05.798Z"
+  },
+  {
+    "placa": "D0I718",
+    "familia": "A",
+    "picador": "TORRES CALDAS OSCAR RUBEN",
+    "nombre": "TORRES CALDAS OSCAR RUBEN",
+    "controlador": "0",
+    "kg": 784.97,
+    "kg_regular": 784.97,
+    "zona": "C",
+    "material": "1001135",
+    "denominacion": "GLORIA LECHE REC. ENTERA 170GRX48U",
+    "cajas": 71,
+    "unds": 131,
+    "n_orden": 0,
+    "timestamp": "2026-12-07T10:19:14.880Z"
   }
 ]
