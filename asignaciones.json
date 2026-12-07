@@ -206,5 +206,21 @@
     "unds": 183,
     "n_orden": 0,
     "timestamp": "2026-12-07T09:32:14.178Z"
+  },
+  {
+    "placa": "AXB855",
+    "familia": "F",
+    "picador": "VILLACORTA PARIOMA, OMAR IVAN",
+    "nombre": "VILLACORTA PARIOMA, OMAR IVAN",
+    "controlador": "0",
+    "kg": 137.04,
+    "kg_regular": 137.04,
+    "zona": "B",
+    "material": "1004551",
+    "denominacion": "GLORIA CREMA DE LECHE UHTX200ML TTSX24UN",
+    "cajas": 24,
+    "unds": 200,
+    "n_orden": 0,
+    "timestamp": "2026-12-07T09:32:24.076Z"
   }
 ]
