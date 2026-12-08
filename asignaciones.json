@@ -302,5 +302,21 @@
     "unds": 27,
     "n_orden": 0,
     "timestamp": "2026-12-08T12:10:21.725Z"
+  },
+  {
+    "placa": "A6R946",
+    "familia": "C",
+    "picador": "GONZALES PACAYA, DANIEL ADRIANO",
+    "nombre": "GONZALES PACAYA, DANIEL ADRIANO",
+    "controlador": "0",
+    "kg": 439.95,
+    "kg_regular": 439.95,
+    "zona": "A",
+    "material": "1004939",
+    "denominacion": "PURA VIDA AGUA X650ML X 12 UND",
+    "cajas": 38,
+    "unds": 17,
+    "n_orden": 0,
+    "timestamp": "2026-12-08T12:10:27.213Z"
   }
 ]
