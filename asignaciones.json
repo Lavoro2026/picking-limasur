@@ -126,5 +126,21 @@
     "unds": 194,
     "n_orden": 0,
     "timestamp": "2026-12-08T11:05:55.985Z"
+  },
+  {
+    "placa": "ASM812",
+    "familia": "F",
+    "picador": "ROLDAM QUICCEÑA, JOSE ANTONIO",
+    "nombre": "ROLDAM QUICCEÑA, JOSE ANTONIO",
+    "controlador": "0",
+    "kg": 22.41,
+    "kg_regular": 22.41,
+    "zona": "C",
+    "material": "1003107",
+    "denominacion": "GLORIA YOG.PAR.DESC.VAINILLA X180GX24U",
+    "cajas": 2,
+    "unds": 85,
+    "n_orden": 0,
+    "timestamp": "2026-12-08T11:06:04.030Z"
   }
 ]
