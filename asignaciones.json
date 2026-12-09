@@ -750,5 +750,21 @@
     "unds": 192,
     "n_orden": 0,
     "timestamp": "2026-12-09T12:38:48.867Z"
+  },
+  {
+    "placa": "A4G840",
+    "familia": "A",
+    "picador": "TORRES CALDAS OSCAR RUBEN",
+    "nombre": "TORRES CALDAS OSCAR RUBEN",
+    "controlador": "0",
+    "kg": 551.02,
+    "kg_regular": 551.02,
+    "zona": "C",
+    "material": "3777",
+    "denominacion": "GLORIA LECHE CONDENSADA PD EO 393GR LATA",
+    "cajas": 44,
+    "unds": 296,
+    "n_orden": 0,
+    "timestamp": "2026-12-09T12:38:56.243Z"
   }
 ]
