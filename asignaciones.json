@@ -1086,5 +1086,21 @@
     "unds": 20,
     "n_orden": 0,
     "timestamp": "2026-12-09T14:12:37.566Z"
+  },
+  {
+    "placa": "A4G840",
+    "familia": "C",
+    "picador": "QUISPE HILARIO, JHONYFER TOWMLEE",
+    "nombre": "QUISPE HILARIO, JHONYFER TOWMLEE",
+    "controlador": "0",
+    "kg": 334.06,
+    "kg_regular": 334.06,
+    "zona": "C",
+    "material": "1005247",
+    "denominacion": "TAMPICO REF CITRUS PUNCH 3L PQTX4UND",
+    "cajas": 28,
+    "unds": 7,
+    "n_orden": 0,
+    "timestamp": "2026-12-09T14:12:46.713Z"
   }
 ]
