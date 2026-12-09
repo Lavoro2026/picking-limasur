@@ -1358,5 +1358,21 @@
     "unds": 21,
     "n_orden": 0,
     "timestamp": "2026-12-09T15:10:17.323Z"
+  },
+  {
+    "placa": "ANI940",
+    "familia": "C",
+    "picador": "PARIONA BEDON, GUSTAVO LEONIDES",
+    "nombre": "PARIONA BEDON, GUSTAVO LEONIDES",
+    "controlador": "0",
+    "kg": 526.24,
+    "kg_regular": 526.24,
+    "zona": "A",
+    "material": "1004939",
+    "denominacion": "PURA VIDA AGUA X650ML X 12 UND",
+    "cajas": 48,
+    "unds": 22,
+    "n_orden": 0,
+    "timestamp": "2026-12-09T15:10:25.309Z"
   }
 ]
