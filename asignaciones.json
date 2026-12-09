@@ -862,5 +862,21 @@
     "unds": 211,
     "n_orden": 0,
     "timestamp": "2026-12-09T12:40:20.166Z"
+  },
+  {
+    "placa": "AZG758",
+    "familia": "A",
+    "picador": "TORRES CALDAS OSCAR RUBEN",
+    "nombre": "TORRES CALDAS OSCAR RUBEN",
+    "controlador": "0",
+    "kg": 680.07,
+    "kg_regular": 680.07,
+    "zona": "F",
+    "material": "1004557",
+    "denominacion": "BONLE ALIM.AZ.C/LECHE Y G.VEG.397GX24UN",
+    "cajas": 60,
+    "unds": 177,
+    "n_orden": 0,
+    "timestamp": "2026-12-09T12:40:30.962Z"
   }
 ]
