@@ -478,5 +478,21 @@
     "unds": 166,
     "n_orden": 0,
     "timestamp": "2026-12-09T12:09:47.109Z"
+  },
+  {
+    "placa": "W6L701",
+    "familia": "B",
+    "picador": "SANCHEZ ABANTO OSMAR",
+    "nombre": "SANCHEZ ABANTO OSMAR",
+    "controlador": "0",
+    "kg": 74.02,
+    "kg_regular": 42.09,
+    "zona": "D",
+    "material": "507331",
+    "denominacion": "CARTAVIO AZUCAR RUBIA X 1 KG X 25 BOL",
+    "cajas": 5,
+    "unds": 8,
+    "n_orden": 0,
+    "timestamp": "2026-12-09T12:10:05.188Z"
   }
 ]
