@@ -990,5 +990,21 @@
     "unds": 26,
     "n_orden": 0,
     "timestamp": "2026-12-09T14:11:32.800Z"
+  },
+  {
+    "placa": "C8F736",
+    "familia": "C",
+    "picador": "QUISPE HILARIO, JHONYFER TOWMLEE",
+    "nombre": "QUISPE HILARIO, JHONYFER TOWMLEE",
+    "controlador": "0",
+    "kg": 985.72,
+    "kg_regular": 985.72,
+    "zona": "A",
+    "material": "1004939",
+    "denominacion": "PURA VIDA AGUA X650ML X 12 UND",
+    "cajas": 95,
+    "unds": 12,
+    "n_orden": 0,
+    "timestamp": "2026-12-09T14:11:44.308Z"
   }
 ]
