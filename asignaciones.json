@@ -878,5 +878,21 @@
     "unds": 20,
     "n_orden": 0,
     "timestamp": "2026-12-10T13:09:56.931Z"
+  },
+  {
+    "placa": "AWH909",
+    "familia": "C",
+    "picador": "PARIONA BEDON, GUSTAVO LEONIDES",
+    "nombre": "PARIONA BEDON, GUSTAVO LEONIDES",
+    "controlador": "0",
+    "kg": 1259.91,
+    "kg_regular": 461.14,
+    "zona": "E",
+    "material": "1004903",
+    "denominacion": "PURA VIDA AGUA DE MESA SIN GAS X 3L",
+    "cajas": 96,
+    "unds": 20,
+    "n_orden": 0,
+    "timestamp": "2026-12-10T13:10:24.083Z"
   }
 ]
