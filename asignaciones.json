@@ -350,5 +350,21 @@
     "unds": 138,
     "n_orden": 0,
     "timestamp": "2026-12-10T12:15:00.181Z"
+  },
+  {
+    "placa": "C5G823",
+    "familia": "B",
+    "picador": "ROLDAM QUICCEÑA, JOSE ANTONIO",
+    "nombre": "ROLDAM QUICCEÑA, JOSE ANTONIO",
+    "controlador": "0",
+    "kg": 939.37,
+    "kg_regular": 292.74,
+    "zona": "B",
+    "material": "1007101",
+    "denominacion": "GL PANETÓN PASIÓN DE CHOCOLATEX500GX6U",
+    "cajas": 77,
+    "unds": 230,
+    "n_orden": 0,
+    "timestamp": "2026-12-10T12:15:12.209Z"
   }
 ]
