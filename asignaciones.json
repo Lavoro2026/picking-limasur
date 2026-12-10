@@ -1454,5 +1454,21 @@
     "unds": 18,
     "n_orden": 0,
     "timestamp": "2026-12-10T03:03:38.606Z"
+  },
+  {
+    "placa": "W6L701",
+    "familia": "C",
+    "picador": "GONZALES PACAYA, DANIEL ADRIANO",
+    "nombre": "GONZALES PACAYA, DANIEL ADRIANO",
+    "controlador": "0",
+    "kg": 915.44,
+    "kg_regular": 85.76,
+    "zona": "D",
+    "material": "1005271",
+    "denominacion": "SAN MATEO AGUA SIN GAS PET 600ML X15UND",
+    "cajas": 91,
+    "unds": 22,
+    "n_orden": 0,
+    "timestamp": "2026-12-10T03:03:49.451Z"
   }
 ]
