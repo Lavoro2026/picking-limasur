@@ -318,5 +318,21 @@
     "unds": 200,
     "n_orden": 0,
     "timestamp": "2026-12-10T12:14:38.246Z"
+  },
+  {
+    "placa": "APC840",
+    "familia": "B",
+    "picador": "ROLDAM QUICCEÑA, JOSE ANTONIO",
+    "nombre": "ROLDAM QUICCEÑA, JOSE ANTONIO",
+    "controlador": "0",
+    "kg": 463.75,
+    "kg_regular": 66.61,
+    "zona": "C",
+    "material": "3759",
+    "denominacion": "GLORIA LECHE CONDENSADA PD 200GR DOYPACK",
+    "cajas": 36,
+    "unds": 120,
+    "n_orden": 0,
+    "timestamp": "2026-12-10T12:14:51.670Z"
   }
 ]
