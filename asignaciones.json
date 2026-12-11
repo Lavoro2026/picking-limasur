@@ -766,5 +766,21 @@
     "unds": 14,
     "n_orden": 0,
     "timestamp": "2026-12-11T13:24:37.888Z"
+  },
+  {
+    "placa": "BVY737",
+    "familia": "C",
+    "picador": "QUISPE HILARIO, JHONYFER TOWMLEE",
+    "nombre": "QUISPE HILARIO, JHONYFER TOWMLEE",
+    "controlador": "0",
+    "kg": 5276.25,
+    "kg_regular": 0,
+    "zona": "F",
+    "material": "1005271",
+    "denominacion": "SAN MATEO AGUA SIN GAS PET 600ML X15UND",
+    "cajas": 525,
+    "unds": 0,
+    "n_orden": 0,
+    "timestamp": "2026-12-11T13:24:56.331Z"
   }
 ]
