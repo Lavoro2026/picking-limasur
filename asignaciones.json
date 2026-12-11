@@ -350,5 +350,21 @@
     "unds": 274,
     "n_orden": 0,
     "timestamp": "2026-12-11T12:26:04.676Z"
+  },
+  {
+    "placa": "AWH909",
+    "familia": "B",
+    "picador": "ROLDAM QUICCEÑA, JOSE ANTONIO",
+    "nombre": "ROLDAM QUICCEÑA, JOSE ANTONIO",
+    "controlador": "0",
+    "kg": 435.89,
+    "kg_regular": 127.49,
+    "zona": "E",
+    "material": "1007101",
+    "denominacion": "GL PANETÓN PASIÓN DE CHOCOLATEX500GX6U",
+    "cajas": 40,
+    "unds": 159,
+    "n_orden": 0,
+    "timestamp": "2026-12-11T12:26:14.795Z"
   }
 ]
