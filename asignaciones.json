@@ -526,5 +526,21 @@
     "unds": 227,
     "n_orden": 0,
     "timestamp": "2026-12-11T12:27:40.306Z"
+  },
+  {
+    "placa": "AMF737",
+    "familia": "B",
+    "picador": "ROLDAM QUICCEÑA, JOSE ANTONIO",
+    "nombre": "ROLDAM QUICCEÑA, JOSE ANTONIO",
+    "controlador": "0",
+    "kg": 616.91,
+    "kg_regular": 122.2,
+    "zona": "B",
+    "material": "507331",
+    "denominacion": "CARTAVIO AZUCAR RUBIA X 1 KG X 25 BOL",
+    "cajas": 46,
+    "unds": 116,
+    "n_orden": 0,
+    "timestamp": "2026-12-11T12:27:47.272Z"
   }
 ]
