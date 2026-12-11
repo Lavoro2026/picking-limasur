@@ -494,5 +494,21 @@
     "unds": 59,
     "n_orden": 0,
     "timestamp": "2026-12-11T12:27:27.418Z"
+  },
+  {
+    "placa": "A1Q874",
+    "familia": "B",
+    "picador": "ROLDAM QUICCEÑA, JOSE ANTONIO",
+    "nombre": "ROLDAM QUICCEÑA, JOSE ANTONIO",
+    "controlador": "0",
+    "kg": 246.14,
+    "kg_regular": 75.81,
+    "zona": "B",
+    "material": "1989",
+    "denominacion": "GLORIA LECHE ENT POLVO X 96 G SCH EXH",
+    "cajas": 15,
+    "unds": 172,
+    "n_orden": 0,
+    "timestamp": "2026-12-11T12:27:31.941Z"
   }
 ]
