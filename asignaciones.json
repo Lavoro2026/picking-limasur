@@ -62,5 +62,21 @@
     "unds": 135,
     "n_orden": 0,
     "timestamp": "2026-12-14T12:09:39.774Z"
+  },
+  {
+    "placa": "D9G880",
+    "familia": "B",
+    "picador": "SANCHEZ ABANTO OSMAR",
+    "nombre": "SANCHEZ ABANTO OSMAR",
+    "controlador": "0",
+    "kg": 972.18,
+    "kg_regular": 142.25,
+    "zona": "D",
+    "material": "3759",
+    "denominacion": "GLORIA LECHE CONDENSADA PD 200GR DOYPACK",
+    "cajas": 83,
+    "unds": 162,
+    "n_orden": 0,
+    "timestamp": "2026-12-14T12:09:52.639Z"
   }
 ]
