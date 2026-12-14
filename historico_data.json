@@ -13390,6 +13390,33 @@
       },
       "total_kg": 139568.93,
       "total_registros": 4986
+    },
+    "2026-12-13": {
+      "fecha": "13/12/2026",
+      "total_kg": 44327.25,
+      "total_kg_regular": 24281.81,
+      "total_cajas": 3619,
+      "total_pickers": 4,
+      "total_placas": 50,
+      "pickers": [
+        "SANCHEZ ABANTO OSMAR",
+        "GONZALES PACAYA, DANIEL ADRIANO",
+        "TORRES CALDAS OSCAR RUBEN",
+        "PARIONA BEDON, GUSTAVO LEONIDES"
+      ],
+      "por_familia": {
+        "C": 25059.46,
+        "B": 10249.8,
+        "A": 9017.99
+      },
+      "por_almacen": {
+        "A": 9484.56,
+        "F": 7494.64,
+        "E": 5840.84,
+        "D": 4538.86,
+        "C": 8148.12,
+        "B": 8820.23
+      }
     }
   }
 }
