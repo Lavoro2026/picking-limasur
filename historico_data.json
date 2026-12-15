@@ -13477,6 +13477,32 @@
       },
       "total_kg": 139568.93,
       "total_registros": 4986
+    },
+    "2026-12-13": {
+      "fecha": "13/12/2026",
+      "total_kg": 23903.31,
+      "total_kg_regular": 7498.63,
+      "total_cajas": 2172,
+      "total_pickers": 3,
+      "total_placas": 51,
+      "pickers": [
+        "GONZALES PACAYA, DANIEL ADRIANO",
+        "SANCHEZ ABANTO OSMAR",
+        "PARIONA BEDON, GUSTAVO LEONIDES"
+      ],
+      "por_familia": {
+        "B": 16292.49,
+        "C": 3163.3,
+        "D": 4447.52
+      },
+      "por_almacen": {
+        "F": 3333.72,
+        "E": 5932.54,
+        "D": 4405.25,
+        "C": 3895.77,
+        "B": 2679.44,
+        "A": 3656.59
+      }
     }
   }
 }
