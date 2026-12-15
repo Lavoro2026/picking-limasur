@@ -734,5 +734,21 @@
     "unds": 5,
     "n_orden": 0,
     "timestamp": "2026-12-15T02:59:10.547Z"
+  },
+  {
+    "placa": "ARD784",
+    "familia": "D",
+    "picador": "GONZALES PACAYA, DANIEL ADRIANO",
+    "nombre": "GONZALES PACAYA, DANIEL ADRIANO",
+    "controlador": "0",
+    "kg": 139.67,
+    "kg_regular": 139.67,
+    "zona": "E",
+    "material": "1050239",
+    "denominacion": "ARUBA REFR. CITRUS PUNCH 400MLX12U",
+    "cajas": 26,
+    "unds": 5,
+    "n_orden": 0,
+    "timestamp": "2026-12-15T02:59:18.947Z"
   }
 ]
