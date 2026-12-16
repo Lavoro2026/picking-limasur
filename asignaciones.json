@@ -510,5 +510,21 @@
     "unds": 0,
     "n_orden": 0,
     "timestamp": "2026-12-16T13:22:32.531Z"
+  },
+  {
+    "placa": "BVY737",
+    "familia": "B",
+    "picador": "ROLDAM QUICCEÑA, JOSE ANTONIO",
+    "nombre": "ROLDAM QUICCEÑA, JOSE ANTONIO",
+    "controlador": "0",
+    "kg": 992.42,
+    "kg_regular": 114.6,
+    "zona": "F",
+    "material": "1008035",
+    "denominacion": "DOLCCI PANETON 800GRX6UND",
+    "cajas": 92,
+    "unds": 0,
+    "n_orden": 0,
+    "timestamp": "2026-12-16T13:22:42.544Z"
   }
 ]
