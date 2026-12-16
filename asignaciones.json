@@ -574,5 +574,21 @@
     "unds": 94,
     "n_orden": 0,
     "timestamp": "2026-12-16T13:32:48.474Z"
+  },
+  {
+    "placa": "CMX715",
+    "familia": "B",
+    "picador": "PARIONA BEDON, GUSTAVO LEONIDES",
+    "nombre": "PARIONA BEDON, GUSTAVO LEONIDES",
+    "controlador": "0",
+    "kg": 595.8,
+    "kg_regular": 170.8,
+    "zona": "E",
+    "material": "1007119",
+    "denominacion": "GLORIA PANETON BOLSAX900GRX6UND NAVIDAD",
+    "cajas": 48,
+    "unds": 214,
+    "n_orden": 0,
+    "timestamp": "2026-12-16T13:33:07.972Z"
   }
 ]
