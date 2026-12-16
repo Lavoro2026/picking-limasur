@@ -334,5 +334,21 @@
     "unds": 119,
     "n_orden": 0,
     "timestamp": "2026-12-16T13:21:41.100Z"
+  },
+  {
+    "placa": "A7Y808",
+    "familia": "B",
+    "picador": "ROLDAM QUICCEÑA, JOSE ANTONIO",
+    "nombre": "ROLDAM QUICCEÑA, JOSE ANTONIO",
+    "controlador": "0",
+    "kg": 680.1,
+    "kg_regular": 148,
+    "zona": "B",
+    "material": "1007119",
+    "denominacion": "GLORIA PANETON BOLSAX900GRX6UND NAVIDAD",
+    "cajas": 61,
+    "unds": 205,
+    "n_orden": 0,
+    "timestamp": "2026-12-16T13:21:45.212Z"
   }
 ]
