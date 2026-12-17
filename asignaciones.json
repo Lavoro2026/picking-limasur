@@ -46,5 +46,21 @@
     "unds": 21,
     "n_orden": 0,
     "timestamp": "2026-12-17T11:46:43.664Z"
+  },
+  {
+    "placa": "APC840",
+    "familia": "C",
+    "picador": "GONZALES PACAYA, DANIEL ADRIANO",
+    "nombre": "GONZALES PACAYA, DANIEL ADRIANO",
+    "controlador": "0",
+    "kg": 1541.01,
+    "kg_regular": 1541.01,
+    "zona": "C",
+    "material": "1004903",
+    "denominacion": "PURA VIDA AGUA DE MESA SIN GAS X 3L",
+    "cajas": 127,
+    "unds": 23,
+    "n_orden": 0,
+    "timestamp": "2026-12-17T11:46:58.355Z"
   }
 ]
