@@ -334,5 +334,21 @@
     "unds": 100,
     "n_orden": 0,
     "timestamp": "2026-12-19T16:13:26.021Z"
+  },
+  {
+    "placa": "ARD784",
+    "familia": "B",
+    "picador": "PARIONA BEDON, GUSTAVO LEONIDES",
+    "nombre": "PARIONA BEDON, GUSTAVO LEONIDES",
+    "controlador": "0",
+    "kg": 1372.57,
+    "kg_regular": 567.95,
+    "zona": "E",
+    "material": "507331",
+    "denominacion": "CARTAVIO AZUCAR RUBIA X 1 KG X 25 BOL",
+    "cajas": 171,
+    "unds": 73,
+    "n_orden": 0,
+    "timestamp": "2026-12-19T16:13:42.223Z"
   }
 ]
