@@ -46,5 +46,21 @@
     "unds": 9,
     "n_orden": 0,
     "timestamp": "2026-12-19T10:33:11.029Z"
+  },
+  {
+    "placa": "A1Q874",
+    "familia": "D",
+    "picador": "GONZALES PACAYA, DANIEL ADRIANO",
+    "nombre": "GONZALES PACAYA, DANIEL ADRIANO",
+    "controlador": "0",
+    "kg": 42.03,
+    "kg_regular": 42.03,
+    "zona": "B",
+    "material": "1003345",
+    "denominacion": "YOFRESH LECH FERMENTADA 320G PQX6 VAINIL",
+    "cajas": 5,
+    "unds": 7,
+    "n_orden": 0,
+    "timestamp": "2026-12-19T10:33:30.620Z"
   }
 ]
