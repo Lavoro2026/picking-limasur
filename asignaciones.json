@@ -142,5 +142,21 @@
     "unds": 23,
     "n_orden": 0,
     "timestamp": "2026-12-19T10:34:57.207Z"
+  },
+  {
+    "placa": "D0I718",
+    "familia": "D",
+    "picador": "GONZALES PACAYA, DANIEL ADRIANO",
+    "nombre": "GONZALES PACAYA, DANIEL ADRIANO",
+    "controlador": "0",
+    "kg": 439.83,
+    "kg_regular": 439.83,
+    "zona": "F",
+    "material": "1005277",
+    "denominacion": "SAN MATEO AGUA SIN GAS 7L BIDON X UND",
+    "cajas": 49,
+    "unds": 36,
+    "n_orden": 0,
+    "timestamp": "2026-12-19T10:35:09.056Z"
   }
 ]
