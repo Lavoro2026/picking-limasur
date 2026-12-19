@@ -254,5 +254,21 @@
     "unds": 25,
     "n_orden": 0,
     "timestamp": "2026-12-19T02:44:23.497Z"
+  },
+  {
+    "placa": "CHX715",
+    "familia": "D",
+    "picador": "GONZALES PACAYA, DANIEL ADRIANO",
+    "nombre": "GONZALES PACAYA, DANIEL ADRIANO",
+    "controlador": "0",
+    "kg": 92.7,
+    "kg_regular": 92.7,
+    "zona": "B",
+    "material": "1050241",
+    "denominacion": "ARUBA REFR. GRANADILLA PUNCH 400MLX12U",
+    "cajas": 9,
+    "unds": 6,
+    "n_orden": 0,
+    "timestamp": "2026-12-19T02:44:35.221Z"
   }
 ]
