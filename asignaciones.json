@@ -318,5 +318,21 @@
     "unds": 172,
     "n_orden": 0,
     "timestamp": "2026-12-19T16:11:52.508Z"
+  },
+  {
+    "placa": "AWH909",
+    "familia": "B",
+    "picador": "PARIONA BEDON, GUSTAVO LEONIDES",
+    "nombre": "PARIONA BEDON, GUSTAVO LEONIDES",
+    "controlador": "0",
+    "kg": 1465.69,
+    "kg_regular": 75.71,
+    "zona": "E",
+    "material": "1989",
+    "denominacion": "GLORIA LECHE ENT POLVO X 96 G SCH EXH",
+    "cajas": 117,
+    "unds": 100,
+    "n_orden": 0,
+    "timestamp": "2026-12-19T16:13:26.021Z"
   }
 ]
