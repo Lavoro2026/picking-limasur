@@ -222,5 +222,21 @@
     "unds": 20,
     "n_orden": 0,
     "timestamp": "2026-12-19T10:35:55.102Z"
+  },
+  {
+    "placa": "CPH810",
+    "familia": "D",
+    "picador": "GONZALES PACAYA, DANIEL ADRIANO",
+    "nombre": "GONZALES PACAYA, DANIEL ADRIANO",
+    "controlador": "0",
+    "kg": 25.08,
+    "kg_regular": 25.08,
+    "zona": "F",
+    "material": "1050249",
+    "denominacion": "ARUBA REFR. BLUE PUNCH 400MLX12U",
+    "cajas": 5,
+    "unds": 0,
+    "n_orden": 0,
+    "timestamp": "2026-12-19T10:36:13.734Z"
   }
 ]
