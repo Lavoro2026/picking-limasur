@@ -574,5 +574,21 @@
     "unds": 217,
     "n_orden": 0,
     "timestamp": "2026-12-20T17:15:51.046Z"
+  },
+  {
+    "placa": "AUP711",
+    "familia": "A",
+    "picador": "SANCHEZ ABANTO OSMAR",
+    "nombre": "SANCHEZ ABANTO OSMAR",
+    "controlador": "0",
+    "kg": 349.83,
+    "kg_regular": 349.83,
+    "zona": "E",
+    "material": "1001135",
+    "denominacion": "GLORIA LECHE REC. ENTERA 170GRX48U",
+    "cajas": 28,
+    "unds": 179,
+    "n_orden": 0,
+    "timestamp": "2026-12-20T17:16:12.120Z"
   }
 ]
