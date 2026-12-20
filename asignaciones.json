@@ -558,5 +558,21 @@
     "unds": 165,
     "n_orden": 0,
     "timestamp": "2026-12-20T17:15:43.737Z"
+  },
+  {
+    "placa": "CMX715",
+    "familia": "A",
+    "picador": "SANCHEZ ABANTO OSMAR",
+    "nombre": "SANCHEZ ABANTO OSMAR",
+    "controlador": "0",
+    "kg": 729.63,
+    "kg_regular": 729.63,
+    "zona": "F",
+    "material": "3777",
+    "denominacion": "GLORIA LECHE CONDENSADA PD EO 393GR LATA",
+    "cajas": 63,
+    "unds": 217,
+    "n_orden": 0,
+    "timestamp": "2026-12-20T17:15:51.046Z"
   }
 ]
