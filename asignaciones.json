@@ -3710,5 +3710,21 @@
     "unds": 235,
     "n_orden": 0,
     "timestamp": "2026-12-21T11:31:27.252Z"
+  },
+  {
+    "placa": "W6L701",
+    "familia": "A",
+    "picador": "HUAMAN CHAVEZ PERCY EDWIN",
+    "nombre": "HUAMAN CHAVEZ PERCY EDWIN",
+    "controlador": "0",
+    "kg": 261.29,
+    "kg_regular": 261.29,
+    "zona": "F",
+    "material": "1001135",
+    "denominacion": "GLORIA LECHE REC. ENTERA 170GRX48U",
+    "cajas": 20,
+    "unds": 154,
+    "n_orden": 0,
+    "timestamp": "2026-12-21T11:31:39.263Z"
   }
 ]
