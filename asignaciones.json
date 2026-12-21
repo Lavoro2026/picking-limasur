@@ -2574,5 +2574,21 @@
     "unds": 265,
     "n_orden": 0,
     "timestamp": "2026-12-21T10:06:01.554Z"
+  },
+  {
+    "placa": "D1V932",
+    "familia": "C",
+    "picador": "ROLDAM QUICCEÑA, JOSE ANTONIO",
+    "nombre": "ROLDAM QUICCEÑA, JOSE ANTONIO",
+    "controlador": "0",
+    "kg": 1026.22,
+    "kg_regular": 1026.22,
+    "zona": "B",
+    "material": "1004939",
+    "denominacion": "PURA VIDA AGUA X650ML X 12 UND",
+    "cajas": 101,
+    "unds": 12,
+    "n_orden": 0,
+    "timestamp": "2026-12-21T10:06:03.877Z"
   }
 ]
