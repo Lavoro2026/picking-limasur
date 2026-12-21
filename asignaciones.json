@@ -3166,5 +3166,21 @@
     "unds": 134,
     "n_orden": 0,
     "timestamp": "2026-12-21T10:46:11.174Z"
+  },
+  {
+    "placa": "F3M892",
+    "familia": "A",
+    "picador": "CARUJAULCA HURTADO, LENIN",
+    "nombre": "CARUJAULCA HURTADO, LENIN",
+    "controlador": "0",
+    "kg": 1122.59,
+    "kg_regular": 1122.59,
+    "zona": "E",
+    "material": "1004557",
+    "denominacion": "BONLE ALIM.AZ.C/LECHE Y G.VEG.397GX24UN",
+    "cajas": 102,
+    "unds": 173,
+    "n_orden": 0,
+    "timestamp": "2026-12-21T11:26:36.681Z"
   }
 ]
