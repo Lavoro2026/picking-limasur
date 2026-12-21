@@ -590,5 +590,21 @@
     "unds": 23,
     "n_orden": 0,
     "timestamp": "2026-12-21T06:41:17.371Z"
+  },
+  {
+    "placa": "BKV855",
+    "familia": "B",
+    "picador": "DEL AGUILA RUIZ ISAAC ISAIAS",
+    "nombre": "DEL AGUILA RUIZ ISAAC ISAIAS",
+    "controlador": "0",
+    "kg": 620.59,
+    "kg_regular": 226.27,
+    "zona": "B",
+    "material": "1007119",
+    "denominacion": "GLORIA PANETON BOLSAX900GRX6UND NAVIDAD",
+    "cajas": 48,
+    "unds": 170,
+    "n_orden": 0,
+    "timestamp": "2026-12-21T06:49:28.785Z"
   }
 ]
