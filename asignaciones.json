@@ -702,5 +702,21 @@
     "unds": 131,
     "n_orden": 0,
     "timestamp": "2026-12-21T07:11:43.963Z"
+  },
+  {
+    "placa": "AMF737",
+    "familia": "B",
+    "picador": "SANCHEZ ABANTO OSMAR",
+    "nombre": "SANCHEZ ABANTO OSMAR",
+    "controlador": "0",
+    "kg": 552.07,
+    "kg_regular": 141.17,
+    "zona": "B",
+    "material": "1007119",
+    "denominacion": "GLORIA PANETON BOLSAX900GRX6UND NAVIDAD",
+    "cajas": 40,
+    "unds": 171,
+    "n_orden": 0,
+    "timestamp": "2026-12-21T07:11:52.705Z"
   }
 ]
