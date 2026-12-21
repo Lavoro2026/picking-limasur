@@ -2334,5 +2334,21 @@
     "unds": 27,
     "n_orden": 0,
     "timestamp": "2026-12-21T10:04:21.769Z"
+  },
+  {
+    "placa": "ATP870",
+    "familia": "F",
+    "picador": "QUISPE HILARIO, JHONYFER TOWMLEE",
+    "nombre": "QUISPE HILARIO, JHONYFER TOWMLEE",
+    "controlador": "0",
+    "kg": 69.92,
+    "kg_regular": 69.92,
+    "zona": "A",
+    "material": "1004551",
+    "denominacion": "GLORIA CREMA DE LECHE UHTX200ML TTSX24UN",
+    "cajas": 7,
+    "unds": 192,
+    "n_orden": 0,
+    "timestamp": "2026-12-21T10:04:23.597Z"
   }
 ]
