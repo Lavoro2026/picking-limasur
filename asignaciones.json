@@ -3838,5 +3838,21 @@
     "unds": 216,
     "n_orden": 0,
     "timestamp": "2026-12-21T11:33:05.695Z"
+  },
+  {
+    "placa": "AMF737",
+    "familia": "A",
+    "picador": "HUAMAN CHAVEZ PERCY EDWIN",
+    "nombre": "HUAMAN CHAVEZ PERCY EDWIN",
+    "controlador": "0",
+    "kg": 1538.94,
+    "kg_regular": 307.54,
+    "zona": "B",
+    "material": "3777",
+    "denominacion": "GLORIA LECHE CONDENSADA PD EO 393GR LATA",
+    "cajas": 139,
+    "unds": 270,
+    "n_orden": 0,
+    "timestamp": "2026-12-21T11:33:23.087Z"
   }
 ]
