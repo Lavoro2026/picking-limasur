@@ -2782,5 +2782,21 @@
     "unds": 114,
     "n_orden": 0,
     "timestamp": "2026-12-21T10:26:22.495Z"
+  },
+  {
+    "placa": "ATB831",
+    "familia": "F",
+    "picador": "VILLACORTA PARIOMA, OMAR IVAN",
+    "nombre": "VILLACORTA PARIOMA, OMAR IVAN",
+    "controlador": "0",
+    "kg": 67.06,
+    "kg_regular": 67.06,
+    "zona": "D",
+    "material": "1003107",
+    "denominacion": "GLORIA YOG.PAR.DESC.VAINILLA X180GX24U",
+    "cajas": 15,
+    "unds": 111,
+    "n_orden": 0,
+    "timestamp": "2026-12-21T10:26:35.769Z"
   }
 ]
