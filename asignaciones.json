@@ -414,5 +414,21 @@
     "unds": 81,
     "n_orden": 0,
     "timestamp": "2026-12-21T06:33:17.148Z"
+  },
+  {
+    "placa": "CKI862",
+    "familia": "A",
+    "picador": "VIZA QUISPE, JOEL ALEXANDER",
+    "nombre": "VIZA QUISPE, JOEL ALEXANDER",
+    "controlador": "0",
+    "kg": 2085.15,
+    "kg_regular": 245.3,
+    "zona": "A",
+    "material": "1007127",
+    "denominacion": "GLORIA PANETON LATAX900GRX6UND NAVIDAD",
+    "cajas": 195,
+    "unds": 128,
+    "n_orden": 0,
+    "timestamp": "2026-12-21T06:33:29.168Z"
   }
 ]
