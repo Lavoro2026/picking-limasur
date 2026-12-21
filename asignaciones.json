@@ -3790,5 +3790,21 @@
     "unds": 61,
     "n_orden": 0,
     "timestamp": "2026-12-21T11:32:26.103Z"
+  },
+  {
+    "placa": "AXB855",
+    "familia": "A",
+    "picador": "HUAMAN CHAVEZ PERCY EDWIN",
+    "nombre": "HUAMAN CHAVEZ PERCY EDWIN",
+    "controlador": "0",
+    "kg": 606.99,
+    "kg_regular": 606.99,
+    "zona": "C",
+    "material": "1004557",
+    "denominacion": "BONLE ALIM.AZ.C/LECHE Y G.VEG.397GX24UN",
+    "cajas": 52,
+    "unds": 197,
+    "n_orden": 0,
+    "timestamp": "2026-12-21T11:32:40.627Z"
   }
 ]
