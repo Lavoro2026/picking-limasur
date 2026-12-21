@@ -958,5 +958,21 @@
     "unds": 29,
     "n_orden": 0,
     "timestamp": "2026-12-21T07:29:41.825Z"
+  },
+  {
+    "placa": "APU790",
+    "familia": "D",
+    "picador": "BAUTISTA ORTIZ JUAN JOSE",
+    "nombre": "BAUTISTA ORTIZ JUAN JOSE",
+    "controlador": "0",
+    "kg": 102.05,
+    "kg_regular": 102.05,
+    "zona": "B",
+    "material": "1005927",
+    "denominacion": "SHAKE UHT MOCACCINO 320 ML BOT PR",
+    "cajas": 21,
+    "unds": 3,
+    "n_orden": 0,
+    "timestamp": "2026-12-21T07:29:59.798Z"
   }
 ]
