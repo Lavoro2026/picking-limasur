@@ -62,5 +62,21 @@
     "unds": 17,
     "n_orden": 0,
     "timestamp": "2026-12-21T05:59:17.706Z"
+  },
+  {
+    "placa": "D9G880",
+    "familia": "A",
+    "picador": "SALVADOR MAMANI ANTONY JEAN PIERRE",
+    "nombre": "SALVADOR MAMANI ANTONY JEAN PIERRE",
+    "controlador": "0",
+    "kg": 1266.27,
+    "kg_regular": 173.16,
+    "zona": "A",
+    "material": "3777",
+    "denominacion": "GLORIA LECHE CONDENSADA PD EO 393GR LATA",
+    "cajas": 113,
+    "unds": 278,
+    "n_orden": 0,
+    "timestamp": "2026-12-21T06:09:21.893Z"
   }
 ]
