@@ -3214,5 +3214,21 @@
     "unds": 163,
     "n_orden": 0,
     "timestamp": "2026-12-21T11:27:03.333Z"
+  },
+  {
+    "placa": "AHX902",
+    "familia": "A",
+    "picador": "CARUJAULCA HURTADO, LENIN",
+    "nombre": "CARUJAULCA HURTADO, LENIN",
+    "controlador": "0",
+    "kg": 389.09,
+    "kg_regular": 389.09,
+    "zona": "C",
+    "material": "1001135",
+    "denominacion": "GLORIA LECHE REC. ENTERA 170GRX48U",
+    "cajas": 31,
+    "unds": 189,
+    "n_orden": 0,
+    "timestamp": "2026-12-21T11:27:14.476Z"
   }
 ]
