@@ -4398,5 +4398,21 @@
     "unds": 198,
     "n_orden": 0,
     "timestamp": "2026-12-21T12:08:49.779Z"
+  },
+  {
+    "placa": "F3M892",
+    "familia": "F",
+    "picador": "LEIVA ACOSTA FERNANDO ALFREDO",
+    "nombre": "LEIVA ACOSTA FERNANDO ALFREDO",
+    "controlador": "0",
+    "kg": 114.59,
+    "kg_regular": 114.59,
+    "zona": "E",
+    "material": "1003107",
+    "denominacion": "GLORIA YOG.PAR.DESC.VAINILLA X180GX24U",
+    "cajas": 24,
+    "unds": 207,
+    "n_orden": 0,
+    "timestamp": "2026-12-21T12:08:58.196Z"
   }
 ]
