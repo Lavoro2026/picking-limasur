@@ -3342,5 +3342,21 @@
     "unds": 223,
     "n_orden": 0,
     "timestamp": "2026-12-21T11:28:52.577Z"
+  },
+  {
+    "placa": "AVA931",
+    "familia": "A",
+    "picador": "CARUJAULCA HURTADO, LENIN",
+    "nombre": "CARUJAULCA HURTADO, LENIN",
+    "controlador": "0",
+    "kg": 1445.19,
+    "kg_regular": 273.94,
+    "zona": "F",
+    "material": "1001273",
+    "denominacion": "GLORIA LECHE REC.ENTERA 390GR BANDEJX24U",
+    "cajas": 137,
+    "unds": 4,
+    "n_orden": 0,
+    "timestamp": "2026-12-21T11:28:54.779Z"
   }
 ]
