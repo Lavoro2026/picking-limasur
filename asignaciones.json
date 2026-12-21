@@ -270,5 +270,21 @@
     "unds": 173,
     "n_orden": 0,
     "timestamp": "2026-12-21T06:27:20.483Z"
+  },
+  {
+    "placa": "APU790",
+    "familia": "C",
+    "picador": "GONZALES PACAYA DANIEL ADRIANO",
+    "nombre": "GONZALES PACAYA DANIEL ADRIANO",
+    "controlador": "0",
+    "kg": 1582.34,
+    "kg_regular": 364.16,
+    "zona": "B",
+    "material": "1004939",
+    "denominacion": "PURA VIDA AGUA X650ML X 12 UND",
+    "cajas": 118,
+    "unds": 7,
+    "n_orden": 0,
+    "timestamp": "2026-12-21T06:28:37.714Z"
   }
 ]
