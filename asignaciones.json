@@ -3646,5 +3646,21 @@
     "unds": 119,
     "n_orden": 0,
     "timestamp": "2026-12-21T11:30:47.274Z"
+  },
+  {
+    "placa": "BVY737",
+    "familia": "B",
+    "picador": "SANCHEZ ABANTO OSMAR",
+    "nombre": "SANCHEZ ABANTO OSMAR",
+    "controlador": "0",
+    "kg": 102.26,
+    "kg_regular": 0,
+    "zona": "D",
+    "material": "1005351",
+    "denominacion": "GLORIA BEB DURAZNO 1L TSA CJX12",
+    "cajas": 8,
+    "unds": 0,
+    "n_orden": 0,
+    "timestamp": "2026-12-21T11:30:49.970Z"
   }
 ]
