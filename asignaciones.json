@@ -1790,5 +1790,21 @@
     "unds": 20,
     "n_orden": 0,
     "timestamp": "2026-12-21T09:03:11.310Z"
+  },
+  {
+    "placa": "D2H719",
+    "familia": "A",
+    "picador": "SALVADOR MAMANI ANTONY JEAN PIERRE",
+    "nombre": "SALVADOR MAMANI ANTONY JEAN PIERRE",
+    "controlador": "0",
+    "kg": 481.32,
+    "kg_regular": 481.32,
+    "zona": "D",
+    "material": "1004557",
+    "denominacion": "BONLE ALIM.AZ.C/LECHE Y G.VEG.397GX24UN",
+    "cajas": 39,
+    "unds": 248,
+    "n_orden": 0,
+    "timestamp": "2026-12-21T09:03:43.138Z"
   }
 ]
