@@ -2718,5 +2718,21 @@
     "unds": 217,
     "n_orden": 0,
     "timestamp": "2026-12-21T10:25:48.336Z"
+  },
+  {
+    "placa": "ANE848",
+    "familia": "F",
+    "picador": "VILLACORTA PARIOMA, OMAR IVAN",
+    "nombre": "VILLACORTA PARIOMA, OMAR IVAN",
+    "controlador": "0",
+    "kg": 55.39,
+    "kg_regular": 55.39,
+    "zona": "F",
+    "material": "1003113",
+    "denominacion": "GLORIA YOG.PAR.DESC.VAINILLA X6UX500G",
+    "cajas": 17,
+    "unds": 2,
+    "n_orden": 0,
+    "timestamp": "2026-12-21T10:25:56.977Z"
   }
 ]
