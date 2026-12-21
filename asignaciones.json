@@ -1438,5 +1438,21 @@
     "unds": 77,
     "n_orden": 0,
     "timestamp": "2026-12-21T08:11:57.499Z"
+  },
+  {
+    "placa": "CMX715",
+    "familia": "C",
+    "picador": "ACEVEDO LEUYACC JHOSTIN FABIAN",
+    "nombre": "ACEVEDO LEUYACC JHOSTIN FABIAN",
+    "controlador": "0",
+    "kg": 977.45,
+    "kg_regular": 977.45,
+    "zona": "C",
+    "material": "1004939",
+    "denominacion": "PURA VIDA AGUA X650ML X 12 UND",
+    "cajas": 103,
+    "unds": 8,
+    "n_orden": 0,
+    "timestamp": "2026-12-21T08:28:59.060Z"
   }
 ]
