@@ -3054,5 +3054,21 @@
     "unds": 39,
     "n_orden": 0,
     "timestamp": "2026-12-21T10:36:32.020Z"
+  },
+  {
+    "placa": "AXB855",
+    "familia": "C",
+    "picador": "CARHUAPOMA GOSURE, ALVARO",
+    "nombre": "CARHUAPOMA GOSURE, ALVARO",
+    "controlador": "0",
+    "kg": 1253.1,
+    "kg_regular": 1253.1,
+    "zona": "C",
+    "material": "1004939",
+    "denominacion": "PURA VIDA AGUA X650ML X 12 UND",
+    "cajas": 123,
+    "unds": 12,
+    "n_orden": 0,
+    "timestamp": "2026-12-21T10:36:45.914Z"
   }
 ]
