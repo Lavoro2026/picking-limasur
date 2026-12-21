@@ -3486,5 +3486,21 @@
     "unds": 199,
     "n_orden": 0,
     "timestamp": "2026-12-21T11:29:53.911Z"
+  },
+  {
+    "placa": "A6R946",
+    "familia": "A",
+    "picador": "PUMA MEDINA GABRIEL HASSEN",
+    "nombre": "PUMA MEDINA GABRIEL HASSEN",
+    "controlador": "0",
+    "kg": 266.81,
+    "kg_regular": 266.81,
+    "zona": "C",
+    "material": "3777",
+    "denominacion": "GLORIA LECHE CONDENSADA PD EO 393GR LATA",
+    "cajas": 20,
+    "unds": 190,
+    "n_orden": 0,
+    "timestamp": "2026-12-21T11:30:00.394Z"
   }
 ]
