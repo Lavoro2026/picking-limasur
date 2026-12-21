@@ -1998,5 +1998,21 @@
     "unds": 222,
     "n_orden": 0,
     "timestamp": "2026-12-21T09:31:05.234Z"
+  },
+  {
+    "placa": "AZG758",
+    "familia": "F",
+    "picador": "ALBINO TITO ANDREW ABDUL",
+    "nombre": "ALBINO TITO ANDREW ABDUL",
+    "controlador": "0",
+    "kg": 131.46,
+    "kg_regular": 131.46,
+    "zona": "E",
+    "material": "1003105",
+    "denominacion": "GLORIA YOG.PAR.DESC.DURAZNO X180GX24U",
+    "cajas": 24,
+    "unds": 152,
+    "n_orden": 0,
+    "timestamp": "2026-12-21T09:35:37.503Z"
   }
 ]
