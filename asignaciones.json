@@ -4078,5 +4078,21 @@
     "unds": 17,
     "n_orden": 0,
     "timestamp": "2026-12-21T11:58:20.981Z"
+  },
+  {
+    "placa": "BVY737",
+    "familia": "D",
+    "picador": "VASQUEZ LIÑAN LUIS MANUEL",
+    "nombre": "VASQUEZ LIÑAN LUIS MANUEL",
+    "controlador": "0",
+    "kg": 1148.24,
+    "kg_regular": 89.84,
+    "zona": "D",
+    "material": "1050239",
+    "denominacion": "ARUBA REFR. CITRUS PUNCH 400MLX12U",
+    "cajas": 218,
+    "unds": 1,
+    "n_orden": 0,
+    "timestamp": "2026-12-21T11:58:34.012Z"
   }
 ]
