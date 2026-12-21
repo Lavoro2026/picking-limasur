@@ -2686,5 +2686,21 @@
     "unds": 204,
     "n_orden": 0,
     "timestamp": "2026-12-21T10:12:38.094Z"
+  },
+  {
+    "placa": "D4R705",
+    "familia": "B",
+    "picador": "DEL AGUILA RUIZ ISAAC ISAIAS",
+    "nombre": "DEL AGUILA RUIZ ISAAC ISAIAS",
+    "controlador": "0",
+    "kg": 546.14,
+    "kg_regular": 311.9,
+    "zona": "F",
+    "material": "3759",
+    "denominacion": "GLORIA LECHE CONDENSADA PD 200GR DOYPACK",
+    "cajas": 46,
+    "unds": 166,
+    "n_orden": 0,
+    "timestamp": "2026-12-21T10:12:59.817Z"
   }
 ]
