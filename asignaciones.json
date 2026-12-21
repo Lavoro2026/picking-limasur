@@ -382,5 +382,21 @@
     "unds": 63,
     "n_orden": 0,
     "timestamp": "2026-12-21T06:32:52.484Z"
+  },
+  {
+    "placa": "P4A742",
+    "familia": "A",
+    "picador": "PUMA MEDINA GABRIEL HASSEN",
+    "nombre": "PUMA MEDINA GABRIEL HASSEN",
+    "controlador": "0",
+    "kg": 228.73,
+    "kg_regular": 228.73,
+    "zona": "A",
+    "material": "1001135",
+    "denominacion": "GLORIA LECHE REC. ENTERA 170GRX48U",
+    "cajas": 19,
+    "unds": 81,
+    "n_orden": 0,
+    "timestamp": "2026-12-21T06:33:00.628Z"
   }
 ]
