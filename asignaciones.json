@@ -990,5 +990,21 @@
     "unds": 99,
     "n_orden": 0,
     "timestamp": "2026-12-21T07:34:35.744Z"
+  },
+  {
+    "placa": "ATB831",
+    "familia": "C",
+    "picador": "ACEVEDO LEUYACC JHOSTIN FABIAN",
+    "nombre": "ACEVEDO LEUYACC JHOSTIN FABIAN",
+    "controlador": "0",
+    "kg": 789.26,
+    "kg_regular": 789.26,
+    "zona": "D",
+    "material": "1004939",
+    "denominacion": "PURA VIDA AGUA X650ML X 12 UND",
+    "cajas": 78,
+    "unds": 13,
+    "n_orden": 0,
+    "timestamp": "2026-12-21T07:43:07.453Z"
   }
 ]
