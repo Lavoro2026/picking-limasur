@@ -1662,5 +1662,21 @@
     "unds": 61,
     "n_orden": 0,
     "timestamp": "2026-12-22T09:35:25.912Z"
+  },
+  {
+    "placa": "P4A742",
+    "familia": "E",
+    "picador": "DEL AGUILA RUIZ ISAAC ISAIAS",
+    "nombre": "DEL AGUILA RUIZ ISAAC ISAIAS",
+    "controlador": "0",
+    "kg": 96.25,
+    "kg_regular": 13.34,
+    "zona": "F",
+    "material": "1050209",
+    "denominacion": "GLORIA YOG.PARC.DESC. X 946G FRESA",
+    "cajas": 15,
+    "unds": 4,
+    "n_orden": 0,
+    "timestamp": "2026-12-22T09:36:03.723Z"
   }
 ]
