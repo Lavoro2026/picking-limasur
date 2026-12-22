@@ -1150,5 +1150,21 @@
     "unds": 59,
     "n_orden": 0,
     "timestamp": "2026-12-22T09:04:18.785Z"
+  },
+  {
+    "placa": "BKT838",
+    "familia": "B",
+    "picador": "CASTILLO TINUCO ALEJANDRO",
+    "nombre": "CASTILLO TINUCO ALEJANDRO",
+    "controlador": "0",
+    "kg": 912.78,
+    "kg_regular": 71.4,
+    "zona": "D",
+    "material": "1989",
+    "denominacion": "GLORIA LECHE ENT POLVO X 96 G SCH EXH",
+    "cajas": 72,
+    "unds": 156,
+    "n_orden": 0,
+    "timestamp": "2026-12-22T09:04:20.920Z"
   }
 ]
