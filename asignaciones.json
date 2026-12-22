@@ -4974,5 +4974,21 @@
     "unds": 31,
     "n_orden": 0,
     "timestamp": "2026-12-22T13:44:32.028Z"
+  },
+  {
+    "placa": "AWH909",
+    "familia": "D",
+    "picador": "GAMBOA GARCIA, JHON ALDO",
+    "nombre": "GAMBOA GARCIA, JHON ALDO",
+    "controlador": "0",
+    "kg": 334.76,
+    "kg_regular": 334.76,
+    "zona": "E",
+    "material": "1004919",
+    "denominacion": "AGUA PURA VIDA CAJA 20L",
+    "cajas": 31,
+    "unds": 3,
+    "n_orden": 0,
+    "timestamp": "2026-12-22T13:44:41.672Z"
   }
 ]
