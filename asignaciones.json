@@ -3454,5 +3454,21 @@
     "unds": 154,
     "n_orden": 0,
     "timestamp": "2026-12-22T12:00:47.027Z"
+  },
+  {
+    "placa": "ACX716",
+    "familia": "D",
+    "picador": "BAUTISTA ORTIZ JUAN JOSE",
+    "nombre": "BAUTISTA ORTIZ JUAN JOSE",
+    "controlador": "0",
+    "kg": 131.57,
+    "kg_regular": 131.57,
+    "zona": "E",
+    "material": "1050239",
+    "denominacion": "ARUBA REFR. CITRUS PUNCH 400MLX12U",
+    "cajas": 17,
+    "unds": 7,
+    "n_orden": 0,
+    "timestamp": "2026-12-22T12:00:56.617Z"
   }
 ]
