@@ -3214,5 +3214,21 @@
     "unds": 92,
     "n_orden": 0,
     "timestamp": "2026-12-22T11:57:10.934Z"
+  },
+  {
+    "placa": "A1A899",
+    "familia": "A",
+    "picador": "VIZA QUISPE, JOEL ALEXANDER",
+    "nombre": "VIZA QUISPE, JOEL ALEXANDER",
+    "controlador": "0",
+    "kg": 179.11,
+    "kg_regular": 179.11,
+    "zona": "F",
+    "material": "1001273",
+    "denominacion": "GLORIA LECHE REC.ENTERA 390GR BANDEJX24U",
+    "cajas": 17,
+    "unds": 0,
+    "n_orden": 0,
+    "timestamp": "2026-12-22T11:57:23.177Z"
   }
 ]
