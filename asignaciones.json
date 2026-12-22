@@ -30,5 +30,21 @@
     "unds": 10,
     "n_orden": 0,
     "timestamp": "2026-12-22T05:29:00.579Z"
+  },
+  {
+    "placa": "C5R934",
+    "familia": "C",
+    "picador": "APAZA QUISPE JORGE LUIS",
+    "nombre": "APAZA QUISPE JORGE LUIS",
+    "controlador": "0",
+    "kg": 764.53,
+    "kg_regular": 764.53,
+    "zona": "A",
+    "material": "1005247",
+    "denominacion": "TAMPICO REF CITRUS PUNCH 3L PQTX4UND",
+    "cajas": 63,
+    "unds": 4,
+    "n_orden": 0,
+    "timestamp": "2026-12-22T05:29:16.300Z"
   }
 ]
