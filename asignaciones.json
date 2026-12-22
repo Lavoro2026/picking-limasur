@@ -2878,5 +2878,21 @@
     "unds": 10,
     "n_orden": 0,
     "timestamp": "2026-12-22T11:17:45.001Z"
+  },
+  {
+    "placa": "ANE848",
+    "familia": "C",
+    "picador": "CARHUAPOMA GOSURE, ALVARO",
+    "nombre": "CARHUAPOMA GOSURE, ALVARO",
+    "controlador": "0",
+    "kg": 1106.35,
+    "kg_regular": 1106.35,
+    "zona": "A",
+    "material": "1005283",
+    "denominacion": "SAN MATEO AGUA CON GAS PET 1.5L X6UND",
+    "cajas": 98,
+    "unds": 3,
+    "n_orden": 0,
+    "timestamp": "2026-12-22T11:17:58.997Z"
   }
 ]
