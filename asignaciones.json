@@ -2414,5 +2414,21 @@
     "unds": 169,
     "n_orden": 0,
     "timestamp": "2026-12-22T10:27:20.315Z"
+  },
+  {
+    "placa": "AXH708",
+    "familia": "F",
+    "picador": "QUISPE HILARIO, JHONYFER TOWMLEE",
+    "nombre": "QUISPE HILARIO, JHONYFER TOWMLEE",
+    "controlador": "0",
+    "kg": 59.63,
+    "kg_regular": 59.63,
+    "zona": "A",
+    "material": "1003107",
+    "denominacion": "GLORIA YOG.PAR.DESC.VAINILLA X180GX24U",
+    "cajas": 5,
+    "unds": 192,
+    "n_orden": 0,
+    "timestamp": "2026-12-22T10:27:28.434Z"
   }
 ]
