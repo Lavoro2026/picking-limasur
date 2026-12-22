@@ -3550,5 +3550,21 @@
     "unds": 30,
     "n_orden": 0,
     "timestamp": "2026-12-22T12:01:58.992Z"
+  },
+  {
+    "placa": "ATB831",
+    "familia": "D",
+    "picador": "BAUTISTA ORTIZ JUAN JOSE",
+    "nombre": "BAUTISTA ORTIZ JUAN JOSE",
+    "controlador": "0",
+    "kg": 261.47,
+    "kg_regular": 261.47,
+    "zona": "B",
+    "material": "1005261",
+    "denominacion": "ARUBA REFRESCO GRANADILLA PUNCH 600 MLX6",
+    "cajas": 26,
+    "unds": 10,
+    "n_orden": 0,
+    "timestamp": "2026-12-22T12:02:11.165Z"
   }
 ]
