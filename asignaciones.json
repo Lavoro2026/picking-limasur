@@ -3182,5 +3182,21 @@
     "unds": 13,
     "n_orden": 0,
     "timestamp": "2026-12-22T11:34:18.512Z"
+  },
+  {
+    "placa": "P4A742",
+    "familia": "C",
+    "picador": "ROLDAM QUICCEÑA, JOSE ANTONIO",
+    "nombre": "ROLDAM QUICCEÑA, JOSE ANTONIO",
+    "controlador": "0",
+    "kg": 2175.3,
+    "kg_regular": 738.15,
+    "zona": "F",
+    "material": "1004903",
+    "denominacion": "PURA VIDA AGUA DE MESA SIN GAS X 3L",
+    "cajas": 192,
+    "unds": 5,
+    "n_orden": 0,
+    "timestamp": "2026-12-22T11:34:43.102Z"
   }
 ]
