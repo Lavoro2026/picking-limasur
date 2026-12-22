@@ -1694,5 +1694,21 @@
     "unds": 42,
     "n_orden": 0,
     "timestamp": "2026-12-22T09:36:13.840Z"
+  },
+  {
+    "placa": "CMX715",
+    "familia": "E",
+    "picador": "DEL AGUILA RUIZ ISAAC ISAIAS",
+    "nombre": "DEL AGUILA RUIZ ISAAC ISAIAS",
+    "controlador": "0",
+    "kg": 131.23,
+    "kg_regular": 36.48,
+    "zona": "F",
+    "material": "1002743",
+    "denominacion": "GLORIA BATTM YOG FRESA C/CHOX146G PTX24U",
+    "cajas": 17,
+    "unds": 78,
+    "n_orden": 0,
+    "timestamp": "2026-12-22T09:36:30.747Z"
   }
 ]
