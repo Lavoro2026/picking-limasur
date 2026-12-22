@@ -3086,5 +3086,21 @@
     "unds": 17,
     "n_orden": 0,
     "timestamp": "2026-12-22T11:33:06.801Z"
+  },
+  {
+    "placa": "ASA790",
+    "familia": "C",
+    "picador": "ROLDAM QUICCEÑA, JOSE ANTONIO",
+    "nombre": "ROLDAM QUICCEÑA, JOSE ANTONIO",
+    "controlador": "0",
+    "kg": 891.44,
+    "kg_regular": 891.44,
+    "zona": "A",
+    "material": "1005247",
+    "denominacion": "TAMPICO REF CITRUS PUNCH 3L PQTX4UND",
+    "cajas": 67,
+    "unds": 16,
+    "n_orden": 0,
+    "timestamp": "2026-12-22T11:33:22.506Z"
   }
 ]
