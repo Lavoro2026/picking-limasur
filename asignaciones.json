@@ -1310,5 +1310,21 @@
     "unds": 213,
     "n_orden": 0,
     "timestamp": "2026-12-22T09:11:16.783Z"
+  },
+  {
+    "placa": "ATP870",
+    "familia": "F",
+    "picador": "MONDRAGON OCMIN LUIS ALBERTO",
+    "nombre": "MONDRAGON OCMIN LUIS ALBERTO",
+    "controlador": "0",
+    "kg": 75.3,
+    "kg_regular": 75.3,
+    "zona": "E",
+    "material": "1003105",
+    "denominacion": "GLORIA YOG.PAR.DESC.DURAZNO X180GX24U",
+    "cajas": 14,
+    "unds": 155,
+    "n_orden": 0,
+    "timestamp": "2026-12-22T09:11:49.410Z"
   }
 ]
