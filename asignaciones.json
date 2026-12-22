@@ -1966,5 +1966,21 @@
     "unds": 20,
     "n_orden": 0,
     "timestamp": "2026-12-22T10:00:11.657Z"
+  },
+  {
+    "placa": "F7B746",
+    "familia": "C",
+    "picador": "CHALCO LEON WALTER HUGO",
+    "nombre": "CHALCO LEON WALTER HUGO",
+    "controlador": "0",
+    "kg": 1113.03,
+    "kg_regular": 1113.03,
+    "zona": "B",
+    "material": "1005247",
+    "denominacion": "TAMPICO REF CITRUS PUNCH 3L PQTX4UND",
+    "cajas": 87,
+    "unds": 9,
+    "n_orden": 0,
+    "timestamp": "2026-12-22T10:00:23.953Z"
   }
 ]
