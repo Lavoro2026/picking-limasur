@@ -4350,5 +4350,21 @@
     "unds": 54,
     "n_orden": 0,
     "timestamp": "2026-12-22T13:14:54.963Z"
+  },
+  {
+    "placa": "F3M892",
+    "familia": "E",
+    "picador": "FRANCIA MENA, LIZANDRO",
+    "nombre": "FRANCIA MENA, LIZANDRO",
+    "controlador": "0",
+    "kg": 211.08,
+    "kg_regular": 19.6,
+    "zona": "A",
+    "material": "1002743",
+    "denominacion": "GLORIA BATTM YOG FRESA C/CHOX146G PTX24U",
+    "cajas": 31,
+    "unds": 90,
+    "n_orden": 0,
+    "timestamp": "2026-12-22T13:15:02.690Z"
   }
 ]
