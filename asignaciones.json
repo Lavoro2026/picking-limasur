@@ -622,5 +622,21 @@
     "unds": 255,
     "n_orden": 0,
     "timestamp": "2026-12-22T07:16:37.356Z"
+  },
+  {
+    "placa": "ASM812",
+    "familia": "B",
+    "picador": "PARIONA BEDON, GUSTAVO LEONIDES",
+    "nombre": "PARIONA BEDON, GUSTAVO LEONIDES",
+    "controlador": "0",
+    "kg": 387.54,
+    "kg_regular": 145.12,
+    "zona": "B",
+    "material": "3759",
+    "denominacion": "GLORIA LECHE CONDENSADA PD 200GR DOYPACK",
+    "cajas": 30,
+    "unds": 180,
+    "n_orden": 0,
+    "timestamp": "2026-12-22T07:16:43.626Z"
   }
 ]
