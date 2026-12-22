@@ -3230,5 +3230,21 @@
     "unds": 0,
     "n_orden": 0,
     "timestamp": "2026-12-22T11:57:23.177Z"
+  },
+  {
+    "placa": "CMX715",
+    "familia": "A",
+    "picador": "VIZA QUISPE, JOEL ALEXANDER",
+    "nombre": "VIZA QUISPE, JOEL ALEXANDER",
+    "controlador": "0",
+    "kg": 503.68,
+    "kg_regular": 503.68,
+    "zona": "F",
+    "material": "3777",
+    "denominacion": "GLORIA LECHE CONDENSADA PD EO 393GR LATA",
+    "cajas": 43,
+    "unds": 176,
+    "n_orden": 0,
+    "timestamp": "2026-12-22T11:57:39.263Z"
   }
 ]
