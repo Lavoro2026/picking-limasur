@@ -4654,5 +4654,21 @@
     "unds": 230,
     "n_orden": 0,
     "timestamp": "2026-12-22T13:38:50.411Z"
+  },
+  {
+    "placa": "APC840",
+    "familia": "F",
+    "picador": "LEIVA ACOSTA FERNANDO ALFREDO",
+    "nombre": "LEIVA ACOSTA FERNANDO ALFREDO",
+    "controlador": "0",
+    "kg": 54.44,
+    "kg_regular": 54.44,
+    "zona": "B",
+    "material": "1004551",
+    "denominacion": "GLORIA CREMA DE LECHE UHTX200ML TTSX24UN",
+    "cajas": 5,
+    "unds": 172,
+    "n_orden": 0,
+    "timestamp": "2026-12-22T13:38:55.845Z"
   }
 ]
