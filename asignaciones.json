@@ -4446,5 +4446,21 @@
     "unds": 69,
     "n_orden": 0,
     "timestamp": "2026-12-22T13:15:57.411Z"
+  },
+  {
+    "placa": "BBI909",
+    "familia": "E",
+    "picador": "FRANCIA MENA, LIZANDRO",
+    "nombre": "FRANCIA MENA, LIZANDRO",
+    "controlador": "0",
+    "kg": 443.5,
+    "kg_regular": 55.61,
+    "zona": "C",
+    "material": "1003133",
+    "denominacion": "GLORIA YOGURT PARC. DESLACT. FRESA 1KG",
+    "cajas": 68,
+    "unds": 88,
+    "n_orden": 0,
+    "timestamp": "2026-12-22T13:16:03.632Z"
   }
 ]
