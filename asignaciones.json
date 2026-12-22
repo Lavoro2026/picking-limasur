@@ -3438,5 +3438,21 @@
     "unds": 10,
     "n_orden": 0,
     "timestamp": "2026-12-22T12:00:38.825Z"
+  },
+  {
+    "placa": "APU790",
+    "familia": "A",
+    "picador": "VIZA QUISPE, JOEL ALEXANDER",
+    "nombre": "VIZA QUISPE, JOEL ALEXANDER",
+    "controlador": "0",
+    "kg": 956.91,
+    "kg_regular": 956.91,
+    "zona": "B",
+    "material": "1004557",
+    "denominacion": "BONLE ALIM.AZ.C/LECHE Y G.VEG.397GX24UN",
+    "cajas": 85,
+    "unds": 154,
+    "n_orden": 0,
+    "timestamp": "2026-12-22T12:00:47.027Z"
   }
 ]
