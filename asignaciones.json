@@ -2590,5 +2590,21 @@
     "unds": 178,
     "n_orden": 0,
     "timestamp": "2026-12-22T10:35:16.648Z"
+  },
+  {
+    "placa": "D7L941",
+    "familia": "F",
+    "picador": "MONDRAGON OCMIN LUIS ALBERTO",
+    "nombre": "MONDRAGON OCMIN LUIS ALBERTO",
+    "controlador": "0",
+    "kg": 80.98,
+    "kg_regular": 80.98,
+    "zona": "F",
+    "material": "1004551",
+    "denominacion": "GLORIA CREMA DE LECHE UHTX200ML TTSX24UN",
+    "cajas": 17,
+    "unds": 110,
+    "n_orden": 0,
+    "timestamp": "2026-12-22T10:35:23.770Z"
   }
 ]
