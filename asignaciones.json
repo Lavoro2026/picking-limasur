@@ -5102,5 +5102,21 @@
     "unds": 11,
     "n_orden": 0,
     "timestamp": "2026-12-22T13:46:12.098Z"
+  },
+  {
+    "placa": "AHX902",
+    "familia": "D",
+    "picador": "GAMBOA GARCIA, JHON ALDO",
+    "nombre": "GAMBOA GARCIA, JHON ALDO",
+    "controlador": "0",
+    "kg": 243.83,
+    "kg_regular": 243.83,
+    "zona": "B",
+    "material": "1004785",
+    "denominacion": "GLORIA BEB CHICHA MORADA X3LTX4BO PET",
+    "cajas": 28,
+    "unds": 32,
+    "n_orden": 0,
+    "timestamp": "2026-12-22T13:46:30.045Z"
   }
 ]
