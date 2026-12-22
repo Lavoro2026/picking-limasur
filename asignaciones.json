@@ -5070,5 +5070,21 @@
     "unds": 46,
     "n_orden": 0,
     "timestamp": "2026-12-22T13:45:46.945Z"
+  },
+  {
+    "placa": "AXB855",
+    "familia": "D",
+    "picador": "GAMBOA GARCIA, JHON ALDO",
+    "nombre": "GAMBOA GARCIA, JHON ALDO",
+    "controlador": "0",
+    "kg": 217.25,
+    "kg_regular": 217.25,
+    "zona": "C",
+    "material": "1050239",
+    "denominacion": "ARUBA REFR. CITRUS PUNCH 400MLX12U",
+    "cajas": 19,
+    "unds": 5,
+    "n_orden": 0,
+    "timestamp": "2026-12-22T13:45:59.554Z"
   }
 ]
