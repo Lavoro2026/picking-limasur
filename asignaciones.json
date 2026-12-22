@@ -510,5 +510,21 @@
     "unds": 6,
     "n_orden": 0,
     "timestamp": "2026-12-22T07:10:03.378Z"
+  },
+  {
+    "placa": "ANI940",
+    "familia": "C",
+    "picador": "APAZA QUISPE JORGE LUIS",
+    "nombre": "APAZA QUISPE JORGE LUIS",
+    "controlador": "0",
+    "kg": 1698.73,
+    "kg_regular": 853.2,
+    "zona": "C",
+    "material": "1004939",
+    "denominacion": "PURA VIDA AGUA X650ML X 12 UND",
+    "cajas": 134,
+    "unds": 30,
+    "n_orden": 0,
+    "timestamp": "2026-12-22T07:10:15.795Z"
   }
 ]
