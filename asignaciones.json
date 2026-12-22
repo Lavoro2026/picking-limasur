@@ -3006,5 +3006,21 @@
     "unds": 9,
     "n_orden": 0,
     "timestamp": "2026-12-22T11:18:56.039Z"
+  },
+  {
+    "placa": "ACX716",
+    "familia": "C",
+    "picador": "CARHUAPOMA GOSURE, ALVARO",
+    "nombre": "CARHUAPOMA GOSURE, ALVARO",
+    "controlador": "0",
+    "kg": 723.59,
+    "kg_regular": 723.59,
+    "zona": "E",
+    "material": "1005247",
+    "denominacion": "TAMPICO REF CITRUS PUNCH 3L PQTX4UND",
+    "cajas": 52,
+    "unds": 18,
+    "n_orden": 0,
+    "timestamp": "2026-12-22T11:19:01.527Z"
   }
 ]
