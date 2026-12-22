@@ -4606,5 +4606,21 @@
     "unds": 97,
     "n_orden": 0,
     "timestamp": "2026-12-22T13:17:07.939Z"
+  },
+  {
+    "placa": "AHX902",
+    "familia": "F",
+    "picador": "LEIVA ACOSTA FERNANDO ALFREDO",
+    "nombre": "LEIVA ACOSTA FERNANDO ALFREDO",
+    "controlador": "0",
+    "kg": 67.75,
+    "kg_regular": 67.75,
+    "zona": "B",
+    "material": "1003105",
+    "denominacion": "GLORIA YOG.PAR.DESC.DURAZNO X180GX24U",
+    "cajas": 12,
+    "unds": 158,
+    "n_orden": 0,
+    "timestamp": "2026-12-22T13:38:38.563Z"
   }
 ]
