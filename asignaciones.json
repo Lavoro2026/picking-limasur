@@ -3950,5 +3950,21 @@
     "unds": 214,
     "n_orden": 0,
     "timestamp": "2026-12-23T13:49:30.018Z"
+  },
+  {
+    "placa": "D1V932",
+    "familia": "A",
+    "picador": "VIZA QUISPE, JOEL ALEXANDER",
+    "nombre": "VIZA QUISPE, JOEL ALEXANDER",
+    "controlador": "0",
+    "kg": 105.16,
+    "kg_regular": 105.16,
+    "zona": "C",
+    "material": "1001135",
+    "denominacion": "GLORIA LECHE REC. ENTERA 170GRX48U",
+    "cajas": 7,
+    "unds": 110,
+    "n_orden": 0,
+    "timestamp": "2026-12-23T13:49:42.215Z"
   }
 ]
