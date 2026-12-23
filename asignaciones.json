@@ -2094,5 +2094,21 @@
     "unds": 7,
     "n_orden": 0,
     "timestamp": "2026-12-23T11:39:59.744Z"
+  },
+  {
+    "placa": "C5R934",
+    "familia": "D",
+    "picador": "VASQUEZ LIÑAN LUIS MANUEL",
+    "nombre": "VASQUEZ LIÑAN LUIS MANUEL",
+    "controlador": "0",
+    "kg": 151.28,
+    "kg_regular": 151.28,
+    "zona": "B",
+    "material": "1005957",
+    "denominacion": "SHAKE UHT CAPUCCINO 320 ML BOT PR",
+    "cajas": 20,
+    "unds": 27,
+    "n_orden": 0,
+    "timestamp": "2026-12-23T11:40:09.492Z"
   }
 ]
