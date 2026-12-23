@@ -2862,5 +2862,21 @@
     "unds": 32,
     "n_orden": 0,
     "timestamp": "2026-12-23T11:49:27.158Z"
+  },
+  {
+    "placa": "CHX715",
+    "familia": "D",
+    "picador": "GAMBOA GARCIA, JHON ALDO",
+    "nombre": "GAMBOA GARCIA, JHON ALDO",
+    "controlador": "0",
+    "kg": 51.2,
+    "kg_regular": 51.2,
+    "zona": "B",
+    "material": "1005241",
+    "denominacion": "TAMPICO REF CITRUS PUNCH 600ML PQTX6UND",
+    "cajas": 7,
+    "unds": 0,
+    "n_orden": 0,
+    "timestamp": "2026-12-23T11:49:36.131Z"
   }
 ]
