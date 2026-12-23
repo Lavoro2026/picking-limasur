@@ -1902,5 +1902,21 @@
     "unds": 269,
     "n_orden": 0,
     "timestamp": "2026-12-23T11:13:01.010Z"
+  },
+  {
+    "placa": "ANE848",
+    "familia": "F",
+    "picador": "ALBINO TITO ANDREW ABDUL",
+    "nombre": "ALBINO TITO ANDREW ABDUL",
+    "controlador": "0",
+    "kg": 30.05,
+    "kg_regular": 30.05,
+    "zona": "F",
+    "material": "1003107",
+    "denominacion": "GLORIA YOG.PAR.DESC.VAINILLA X180GX24U",
+    "cajas": 5,
+    "unds": 81,
+    "n_orden": 0,
+    "timestamp": "2026-12-23T11:23:49.885Z"
   }
 ]
