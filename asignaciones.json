@@ -2910,5 +2910,21 @@
     "unds": 21,
     "n_orden": 0,
     "timestamp": "2026-12-23T11:49:54.586Z"
+  },
+  {
+    "placa": "DUMMYS02",
+    "familia": "B",
+    "picador": "PARIONA BEDON, GUSTAVO LEONIDES",
+    "nombre": "PARIONA BEDON, GUSTAVO LEONIDES",
+    "controlador": "0",
+    "kg": 4.3,
+    "kg_regular": 1.25,
+    "zona": "G",
+    "material": "1003577",
+    "denominacion": "YOFRESH LECH.FER. TTPK 190G FRESA",
+    "cajas": 0,
+    "unds": 12,
+    "n_orden": 0,
+    "timestamp": "2026-12-23T11:51:21.336Z"
   }
 ]
