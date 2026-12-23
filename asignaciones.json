@@ -1454,5 +1454,21 @@
     "unds": 11,
     "n_orden": 0,
     "timestamp": "2026-12-23T10:26:00.443Z"
+  },
+  {
+    "placa": "APC840",
+    "familia": "C",
+    "picador": "APAZA QUISPE JORGE LUIS",
+    "nombre": "APAZA QUISPE JORGE LUIS",
+    "controlador": "0",
+    "kg": 2065.91,
+    "kg_regular": 956.39,
+    "zona": "B",
+    "material": "1004903",
+    "denominacion": "PURA VIDA AGUA DE MESA SIN GAS X 3L",
+    "cajas": 185,
+    "unds": 9,
+    "n_orden": 0,
+    "timestamp": "2026-12-23T10:26:33.383Z"
   }
 ]
