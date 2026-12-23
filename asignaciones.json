@@ -910,5 +910,21 @@
     "unds": 206,
     "n_orden": 0,
     "timestamp": "2026-12-23T09:25:13.505Z"
+  },
+  {
+    "placa": "BKT838",
+    "familia": "B",
+    "picador": "PARIONA BEDON, GUSTAVO LEONIDES",
+    "nombre": "PARIONA BEDON, GUSTAVO LEONIDES",
+    "controlador": "0",
+    "kg": 461.93,
+    "kg_regular": 32.67,
+    "zona": "D",
+    "material": "1001507",
+    "denominacion": "BONLÉ CHOCOLATADA UHT X800 ML X12U BOLSA",
+    "cajas": 35,
+    "unds": 119,
+    "n_orden": 0,
+    "timestamp": "2026-12-23T09:25:24.636Z"
   }
 ]
