@@ -814,5 +814,21 @@
     "unds": 145,
     "n_orden": 0,
     "timestamp": "2026-12-23T08:59:50.333Z"
+  },
+  {
+    "placa": "ASM907",
+    "familia": "F",
+    "picador": "ALBINO TITO ANDREW ABDUL",
+    "nombre": "ALBINO TITO ANDREW ABDUL",
+    "controlador": "0",
+    "kg": 100.29,
+    "kg_regular": 100.29,
+    "zona": "A",
+    "material": "1004551",
+    "denominacion": "GLORIA CREMA DE LECHE UHTX200ML TTSX24UN",
+    "cajas": 14,
+    "unds": 116,
+    "n_orden": 0,
+    "timestamp": "2026-12-23T09:00:04.767Z"
   }
 ]
