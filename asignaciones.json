@@ -222,5 +222,21 @@
     "unds": 264,
     "n_orden": 0,
     "timestamp": "2026-12-23T07:21:35.985Z"
+  },
+  {
+    "placa": "C5G823",
+    "familia": "B",
+    "picador": "CORDOVA QUISPE ISAC PLACIDO",
+    "nombre": "CORDOVA QUISPE ISAC PLACIDO",
+    "controlador": "0",
+    "kg": 245.7,
+    "kg_regular": 53.5,
+    "zona": "A",
+    "material": "1007119",
+    "denominacion": "GLORIA PANETON BOLSAX900GRX6UND NAVIDAD",
+    "cajas": 18,
+    "unds": 121,
+    "n_orden": 0,
+    "timestamp": "2026-12-23T07:21:58.488Z"
   }
 ]
