@@ -1198,5 +1198,21 @@
     "unds": 15,
     "n_orden": 0,
     "timestamp": "2026-12-23T09:58:49.461Z"
+  },
+  {
+    "placa": "ARD784",
+    "familia": "B",
+    "picador": "SANCHEZ ABANTO OSMAR",
+    "nombre": "SANCHEZ ABANTO OSMAR",
+    "controlador": "0",
+    "kg": 1236.92,
+    "kg_regular": 327.45,
+    "zona": "E",
+    "material": "1003899",
+    "denominacion": "BONLE MANJARBLANCO X1KG BOLSAX10UND",
+    "cajas": 113,
+    "unds": 113,
+    "n_orden": 0,
+    "timestamp": "2026-12-23T10:07:52.852Z"
   }
 ]
