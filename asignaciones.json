@@ -3278,5 +3278,21 @@
     "unds": 146,
     "n_orden": 0,
     "timestamp": "2026-12-23T13:40:23.117Z"
+  },
+  {
+    "placa": "B0V924",
+    "familia": "A",
+    "picador": "CARUJAULCA HURTADO, LENIN",
+    "nombre": "CARUJAULCA HURTADO, LENIN",
+    "controlador": "0",
+    "kg": 672.9,
+    "kg_regular": 672.9,
+    "zona": "D",
+    "material": "3777",
+    "denominacion": "GLORIA LECHE CONDENSADA PD EO 393GR LATA",
+    "cajas": 57,
+    "unds": 225,
+    "n_orden": 0,
+    "timestamp": "2026-12-23T13:40:34.582Z"
   }
 ]
