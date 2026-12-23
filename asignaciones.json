@@ -2590,5 +2590,21 @@
     "unds": 46,
     "n_orden": 0,
     "timestamp": "2026-12-23T11:47:12.625Z"
+  },
+  {
+    "placa": "DUMMYS17",
+    "familia": "B",
+    "picador": "PARIONA BEDON, GUSTAVO LEONIDES",
+    "nombre": "PARIONA BEDON, GUSTAVO LEONIDES",
+    "controlador": "0",
+    "kg": 72.19,
+    "kg_regular": 21.94,
+    "zona": "I",
+    "material": "1040085",
+    "denominacion": "GLORIA BEB NARANJ 1.5L TTS CJAX8U",
+    "cajas": 7,
+    "unds": 34,
+    "n_orden": 0,
+    "timestamp": "2026-12-23T11:47:20.578Z"
   }
 ]
