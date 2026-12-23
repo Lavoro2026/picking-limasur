@@ -2494,5 +2494,21 @@
     "unds": 251,
     "n_orden": 0,
     "timestamp": "2026-12-23T11:46:48.792Z"
+  },
+  {
+    "placa": "DUMMYS07",
+    "familia": "B",
+    "picador": "OCAMPO FARFAN FELIX FERNANDO",
+    "nombre": "OCAMPO FARFAN FELIX FERNANDO",
+    "controlador": "0",
+    "kg": 29.69,
+    "kg_regular": 5.09,
+    "zona": "H",
+    "material": "537991",
+    "denominacion": "GLORIA MERMELADA 90GR PQTX12 FRESA",
+    "cajas": 0,
+    "unds": 59,
+    "n_orden": 0,
+    "timestamp": "2026-12-23T11:46:53.549Z"
   }
 ]
