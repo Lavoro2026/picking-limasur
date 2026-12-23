@@ -3710,5 +3710,21 @@
     "unds": 117,
     "n_orden": 0,
     "timestamp": "2026-12-23T13:44:33.802Z"
+  },
+  {
+    "placa": "BVY737",
+    "familia": "A",
+    "picador": "VILLACORTA PARIOMA, OMAR IVAN",
+    "nombre": "VILLACORTA PARIOMA, OMAR IVAN",
+    "controlador": "0",
+    "kg": 22.39,
+    "kg_regular": 22.39,
+    "zona": "F",
+    "material": "1001273",
+    "denominacion": "GLORIA LECHE REC.ENTERA 390GR BANDEJX24U",
+    "cajas": 2,
+    "unds": 3,
+    "n_orden": 0,
+    "timestamp": "2026-12-23T13:44:49.182Z"
   }
 ]
