@@ -3742,5 +3742,21 @@
     "unds": 177,
     "n_orden": 0,
     "timestamp": "2026-12-23T13:44:58.468Z"
+  },
+  {
+    "placa": "W6L701",
+    "familia": "A",
+    "picador": "VILLACORTA PARIOMA, OMAR IVAN",
+    "nombre": "VILLACORTA PARIOMA, OMAR IVAN",
+    "controlador": "0",
+    "kg": 772.7,
+    "kg_regular": 772.7,
+    "zona": "F",
+    "material": "1001135",
+    "denominacion": "GLORIA LECHE REC. ENTERA 170GRX48U",
+    "cajas": 68,
+    "unds": 179,
+    "n_orden": 0,
+    "timestamp": "2026-12-23T13:45:01.861Z"
   }
 ]
