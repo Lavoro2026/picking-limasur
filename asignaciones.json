@@ -382,5 +382,21 @@
     "unds": 12,
     "n_orden": 0,
     "timestamp": "2026-12-23T07:53:15.079Z"
+  },
+  {
+    "placa": "CHX715",
+    "familia": "B",
+    "picador": "CORDOVA QUISPE ISAC PLACIDO",
+    "nombre": "CORDOVA QUISPE ISAC PLACIDO",
+    "controlador": "0",
+    "kg": 221.26,
+    "kg_regular": 2.77,
+    "zona": "B",
+    "material": "1003893",
+    "denominacion": "BONLE MANJARBLANCO DISPLAYX 200GRX50U",
+    "cajas": 15,
+    "unds": 48,
+    "n_orden": 0,
+    "timestamp": "2026-12-23T07:53:19.035Z"
   }
 ]
