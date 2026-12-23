@@ -2430,5 +2430,21 @@
     "unds": 63,
     "n_orden": 0,
     "timestamp": "2026-12-23T11:46:24.099Z"
+  },
+  {
+    "placa": "DUMMYS13",
+    "familia": "B",
+    "picador": "OCAMPO FARFAN FELIX FERNANDO",
+    "nombre": "OCAMPO FARFAN FELIX FERNANDO",
+    "controlador": "0",
+    "kg": 2.09,
+    "kg_regular": 1.07,
+    "zona": "H",
+    "material": "1050169",
+    "denominacion": "GLORIA UHT LECHE ENTERA TTP X 946 ML",
+    "cajas": 0,
+    "unds": 3,
+    "n_orden": 0,
+    "timestamp": "2026-12-23T11:46:32.547Z"
   }
 ]
