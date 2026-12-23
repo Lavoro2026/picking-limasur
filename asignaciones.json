@@ -1982,5 +1982,21 @@
     "unds": 0,
     "n_orden": 0,
     "timestamp": "2026-12-23T11:38:59.764Z"
+  },
+  {
+    "placa": "D2H719",
+    "familia": "D",
+    "picador": "GALVEZ MESIAS ISMAEL FABRIZIO",
+    "nombre": "GALVEZ MESIAS ISMAEL FABRIZIO",
+    "controlador": "0",
+    "kg": 165.96,
+    "kg_regular": 165.96,
+    "zona": "E",
+    "material": "1005957",
+    "denominacion": "SHAKE UHT CAPUCCINO 320 ML BOT PR",
+    "cajas": 23,
+    "unds": 31,
+    "n_orden": 0,
+    "timestamp": "2026-12-23T11:39:10.583Z"
   }
 ]
