@@ -462,5 +462,21 @@
     "unds": 261,
     "n_orden": 0,
     "timestamp": "2026-12-23T07:57:28.491Z"
+  },
+  {
+    "placa": "F1E927",
+    "familia": "B",
+    "picador": "OCAMPO FARFAN FELIX FERNANDO",
+    "nombre": "OCAMPO FARFAN FELIX FERNANDO",
+    "controlador": "0",
+    "kg": 691.54,
+    "kg_regular": 239.68,
+    "zona": "B",
+    "material": "3759",
+    "denominacion": "GLORIA LECHE CONDENSADA PD 200GR DOYPACK",
+    "cajas": 49,
+    "unds": 237,
+    "n_orden": 0,
+    "timestamp": "2026-12-23T07:57:47.069Z"
   }
 ]
