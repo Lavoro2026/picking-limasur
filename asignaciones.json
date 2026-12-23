@@ -3022,5 +3022,21 @@
     "unds": 36,
     "n_orden": 0,
     "timestamp": "2026-12-23T11:52:07.560Z"
+  },
+  {
+    "placa": "BVY737",
+    "familia": "B",
+    "picador": "SANCHEZ ABANTO OSMAR",
+    "nombre": "SANCHEZ ABANTO OSMAR",
+    "controlador": "0",
+    "kg": 65.65,
+    "kg_regular": 0,
+    "zona": "F",
+    "material": "1050173",
+    "denominacion": "GLORIA ZEROLACT UHT SIN LACT 946ML TTP",
+    "cajas": 5,
+    "unds": 4,
+    "n_orden": 0,
+    "timestamp": "2026-12-23T11:52:09.469Z"
   }
 ]
