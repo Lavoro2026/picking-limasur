@@ -3102,5 +3102,21 @@
     "unds": 0,
     "n_orden": 0,
     "timestamp": "2026-12-23T11:52:31.808Z"
+  },
+  {
+    "placa": "DUMMYS10",
+    "familia": "B",
+    "picador": "SANCHEZ ABANTO OSMAR",
+    "nombre": "SANCHEZ ABANTO OSMAR",
+    "controlador": "0",
+    "kg": 49.25,
+    "kg_regular": 0,
+    "zona": "H",
+    "material": "1050177",
+    "denominacion": "GLORIA UHT NIÑOS C/DHA X946MLX12U TTP",
+    "cajas": 4,
+    "unds": 0,
+    "n_orden": 0,
+    "timestamp": "2026-12-23T11:52:38.018Z"
   }
 ]
