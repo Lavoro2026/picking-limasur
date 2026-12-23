@@ -2606,5 +2606,21 @@
     "unds": 34,
     "n_orden": 0,
     "timestamp": "2026-12-23T11:47:20.578Z"
+  },
+  {
+    "placa": "V2F841",
+    "familia": "D",
+    "picador": "BAUTISTA ORTIZ JUAN JOSE",
+    "nombre": "BAUTISTA ORTIZ JUAN JOSE",
+    "controlador": "0",
+    "kg": 63.22,
+    "kg_regular": 63.22,
+    "zona": "B",
+    "material": "1005255",
+    "denominacion": "ARUBA REFRESCO CITRUS PUNCH 600 MLX6U",
+    "cajas": 16,
+    "unds": 9,
+    "n_orden": 0,
+    "timestamp": "2026-12-23T11:47:26.168Z"
   }
 ]
