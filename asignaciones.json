@@ -3726,5 +3726,21 @@
     "unds": 3,
     "n_orden": 0,
     "timestamp": "2026-12-23T13:44:49.182Z"
+  },
+  {
+    "placa": "D7L941",
+    "familia": "A",
+    "picador": "PUMA MEDINA GABRIEL HASSEN",
+    "nombre": "PUMA MEDINA GABRIEL HASSEN",
+    "controlador": "0",
+    "kg": 494.58,
+    "kg_regular": 494.58,
+    "zona": "E",
+    "material": "1004557",
+    "denominacion": "BONLE ALIM.AZ.C/LECHE Y G.VEG.397GX24UN",
+    "cajas": 41,
+    "unds": 177,
+    "n_orden": 0,
+    "timestamp": "2026-12-23T13:44:58.468Z"
   }
 ]
