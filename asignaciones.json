@@ -2030,5 +2030,21 @@
     "unds": 14,
     "n_orden": 0,
     "timestamp": "2026-12-23T11:39:20.042Z"
+  },
+  {
+    "placa": "A1A899",
+    "familia": "D",
+    "picador": "GALVEZ MESIAS ISMAEL FABRIZIO",
+    "nombre": "GALVEZ MESIAS ISMAEL FABRIZIO",
+    "controlador": "0",
+    "kg": 2.07,
+    "kg_regular": 2.07,
+    "zona": "F",
+    "material": "1003343",
+    "denominacion": "YOFRESH LECH FERMENTADA 320G PQX6 FRESA",
+    "cajas": 1,
+    "unds": 0,
+    "n_orden": 0,
+    "timestamp": "2026-12-23T11:39:28.749Z"
   }
 ]
