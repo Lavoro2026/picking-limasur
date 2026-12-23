@@ -1102,5 +1102,21 @@
     "unds": 10,
     "n_orden": 0,
     "timestamp": "2026-12-23T09:56:11.877Z"
+  },
+  {
+    "placa": "AUP711",
+    "familia": "D",
+    "picador": "GALVEZ MESIAS ISMAEL FABRIZIO",
+    "nombre": "GALVEZ MESIAS ISMAEL FABRIZIO",
+    "controlador": "0",
+    "kg": 5.06,
+    "kg_regular": 5.06,
+    "zona": "C",
+    "material": "1050243",
+    "denominacion": "ARUBA REFR. RED PUNCH 400MLX12U",
+    "cajas": 1,
+    "unds": 0,
+    "n_orden": 0,
+    "timestamp": "2026-12-23T09:56:32.674Z"
   }
 ]
