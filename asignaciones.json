@@ -3934,5 +3934,21 @@
     "unds": 156,
     "n_orden": 0,
     "timestamp": "2026-12-23T13:49:17.630Z"
+  },
+  {
+    "placa": "AXB855",
+    "familia": "A",
+    "picador": "VIZA QUISPE, JOEL ALEXANDER",
+    "nombre": "VIZA QUISPE, JOEL ALEXANDER",
+    "controlador": "0",
+    "kg": 297.26,
+    "kg_regular": 297.26,
+    "zona": "C",
+    "material": "1004557",
+    "denominacion": "BONLE ALIM.AZ.C/LECHE Y G.VEG.397GX24UN",
+    "cajas": 22,
+    "unds": 214,
+    "n_orden": 0,
+    "timestamp": "2026-12-23T13:49:30.018Z"
   }
 ]
