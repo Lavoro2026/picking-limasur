@@ -3134,5 +3134,21 @@
     "unds": 263,
     "n_orden": 0,
     "timestamp": "2026-12-23T11:52:57.488Z"
+  },
+  {
+    "placa": "BBI909",
+    "familia": "A",
+    "picador": "SALVADOR MAMANI ANTONY JEAN PIERRE",
+    "nombre": "SALVADOR MAMANI ANTONY JEAN PIERRE",
+    "controlador": "0",
+    "kg": 395.14,
+    "kg_regular": 395.14,
+    "zona": "E",
+    "material": "1001135",
+    "denominacion": "GLORIA LECHE REC. ENTERA 170GRX48U",
+    "cajas": 32,
+    "unds": 170,
+    "n_orden": 0,
+    "timestamp": "2026-12-23T12:24:52.532Z"
   }
 ]
