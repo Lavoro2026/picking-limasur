@@ -29192,69 +29192,30 @@
     ],
     "2026-12-23": [
       {
-        "picador": "CARHUAPOMA GOSURE, ALVARO",
-        "nombre": "CARHUAPOMA GOSURE, ALVARO",
+        "picador": "ACEVEDO LEUYACC JHOSTIN FABIAN",
+        "nombre": "ACEVEDO LEUYACC JHOSTIN FABIAN",
         "familia": "C",
-        "placa": "AXH708",
-        "zona": "A",
-        "controlador": "0",
-        "kg": 3258.01,
-        "kg_regular": 1103.19,
-        "cajas": 264,
-        "unds": 9,
-        "timestamp": "2026-12-24T04:17:22.759Z"
-      },
-      {
-        "picador": "CORDOVA QUISPE ISAC PLACIDO",
-        "nombre": "CORDOVA QUISPE ISAC PLACIDO",
-        "familia": "B",
         "placa": "BBI909",
         "zona": "E",
         "controlador": "0",
-        "kg": 499.46,
-        "kg_regular": 160.1,
-        "cajas": 34,
-        "unds": 253,
-        "timestamp": "2026-12-24T07:14:29.853Z"
+        "kg": 3326.29,
+        "kg_regular": 1162.19,
+        "cajas": 275,
+        "unds": 10,
+        "timestamp": "2026-12-24T07:42:10.681Z"
       },
       {
-        "picador": "CASTILLO TINUCO ALEJANDRO",
-        "nombre": "CASTILLO TINUCO ALEJANDRO",
-        "familia": "B",
-        "placa": "AXB855",
-        "zona": "C",
+        "picador": "ACEVEDO LEUYACC JHOSTIN FABIAN",
+        "nombre": "ACEVEDO LEUYACC JHOSTIN FABIAN",
+        "familia": "C",
+        "placa": "AHX902",
+        "zona": "E",
         "controlador": "0",
-        "kg": 543.35,
-        "kg_regular": 96.39,
-        "cajas": 46,
-        "unds": 121,
-        "timestamp": "2026-12-24T07:39:59.107Z"
-      },
-      {
-        "picador": "CASTILLO TINUCO ALEJANDRO",
-        "nombre": "CASTILLO TINUCO ALEJANDRO",
-        "familia": "B",
-        "placa": "ATP870",
-        "zona": "F",
-        "controlador": "0",
-        "kg": 524.15,
-        "kg_regular": 96.49,
-        "cajas": 39,
-        "unds": 240,
-        "timestamp": "2026-12-24T07:40:47.328Z"
-      },
-      {
-        "picador": "CASTILLO TINUCO ALEJANDRO",
-        "nombre": "CASTILLO TINUCO ALEJANDRO",
-        "familia": "B",
-        "placa": "AXH708",
-        "zona": "A",
-        "controlador": "0",
-        "kg": 283.38,
-        "kg_regular": 107.1,
-        "cajas": 17,
-        "unds": 234,
-        "timestamp": "2026-12-24T07:41:26.990Z"
+        "kg": 1847.94,
+        "kg_regular": 758.14,
+        "cajas": 148,
+        "unds": 3,
+        "timestamp": "2026-12-24T07:42:25.610Z"
       }
     ]
   }
