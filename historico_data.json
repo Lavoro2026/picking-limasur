@@ -12550,50 +12550,25 @@
     },
     "2026-12-23": {
       "fecha": "23/12/2026",
-      "total_kg": 143699.32,
-      "total_kg_regular": 77067.63,
-      "total_cajas": 12325,
-      "total_pickers": 20,
-      "total_placas": 253,
+      "total_kg": 5108.35,
+      "total_kg_regular": 1563.27,
+      "total_cajas": 400,
+      "total_pickers": 3,
+      "total_placas": 5,
       "pickers": [
-        "MONDRAGON OCMIN LUIS ALBERTO",
-        "ACEVEDO LEUYACC JHOSTIN FABIAN",
-        "SALVADOR MAMANI ANTONY JEAN PIERRE",
-        "OCAMPO FARFAN FELIX FERNANDO",
-        "SANCHEZ ABANTO OSMAR",
-        "GONZALES PACAYA, DANIEL ADRIANO",
         "CASTILLO TINUCO ALEJANDRO",
         "CORDOVA QUISPE ISAC PLACIDO",
-        "PARIONA BEDON, GUSTAVO LEONIDES",
-        "GALVEZ MESIAS ISMAEL FABRIZIO",
-        "ALBINO TITO ANDREW ABDUL",
-        "APAZA QUISPE JORGE LUIS",
-        "CARUJAULCA HURTADO, LENIN",
-        "CHALCO LEON WALTER HUGO",
-        "VASQUEZ LIÑAN LUIS MANUEL",
-        "BAUTISTA ORTIZ JUAN JOSE",
-        "GAMBOA GARCIA, JHON ALDO",
-        "VILLACORTA PARIOMA, OMAR IVAN",
-        "PUMA MEDINA GABRIEL HASSEN",
-        "VIZA QUISPE, JOEL ALEXANDER"
+        "CARHUAPOMA GOSURE, ALVARO"
       ],
       "por_familia": {
-        "F": 3323.169999999999,
-        "C": 60093.54999999999,
-        "A": 35099.71,
-        "B": 36750.090000000004,
-        "D": 8432.800000000001
+        "C": 3258.01,
+        "B": 1850.34
       },
       "por_almacen": {
-        "A": 28602.190000000002,
-        "B": 23704.690000000002,
-        "C": 26995.22,
-        "D": 25956.280000000002,
-        "E": 15542.519999999999,
-        "F": 19557.279999999995,
-        "I": 1128.7,
-        "H": 1330.91,
-        "G": 881.53
+        "A": 3541.39,
+        "E": 499.46,
+        "C": 543.35,
+        "F": 524.15
       }
     },
     "2026-09-24": {
