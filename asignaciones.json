@@ -1486,5 +1486,21 @@
     "unds": 14,
     "n_orden": 0,
     "timestamp": "2026-12-24T12:04:13.980Z"
+  },
+  {
+    "placa": "D9P934",
+    "familia": "D",
+    "picador": "GALVEZ MESIAS ISMAEL FABRIZIO",
+    "nombre": "GALVEZ MESIAS ISMAEL FABRIZIO",
+    "controlador": "0",
+    "kg": 17.78,
+    "kg_regular": 17.78,
+    "zona": "C",
+    "material": "1005249",
+    "denominacion": "TAMPICO REF CITRUS PUNCH 3.78L PQTX2UND",
+    "cajas": 2,
+    "unds": 1,
+    "n_orden": 0,
+    "timestamp": "2026-12-24T12:04:24.651Z"
   }
 ]
