@@ -1598,5 +1598,21 @@
     "unds": 21,
     "n_orden": 0,
     "timestamp": "2026-12-24T12:30:31.311Z"
+  },
+  {
+    "placa": "AXH708",
+    "familia": "D",
+    "picador": "BAUTISTA ORTIZ JUAN JOSE",
+    "nombre": "BAUTISTA ORTIZ JUAN JOSE",
+    "controlador": "0",
+    "kg": 474.15,
+    "kg_regular": 474.15,
+    "zona": "A",
+    "material": "1005957",
+    "denominacion": "SHAKE UHT CAPUCCINO 320 ML BOT PR",
+    "cajas": 49,
+    "unds": 18,
+    "n_orden": 0,
+    "timestamp": "2026-12-24T12:30:43.692Z"
   }
 ]
