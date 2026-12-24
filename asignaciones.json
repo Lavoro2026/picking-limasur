@@ -1774,5 +1774,21 @@
     "unds": 0,
     "n_orden": 0,
     "timestamp": "2026-12-24T12:32:51.958Z"
+  },
+  {
+    "placa": "CPH810",
+    "familia": "D",
+    "picador": "BAUTISTA ORTIZ JUAN JOSE",
+    "nombre": "BAUTISTA ORTIZ JUAN JOSE",
+    "controlador": "0",
+    "kg": 298.78,
+    "kg_regular": 298.78,
+    "zona": "F",
+    "material": "1050243",
+    "denominacion": "ARUBA REFR. RED PUNCH 400MLX12U",
+    "cajas": 47,
+    "unds": 10,
+    "n_orden": 0,
+    "timestamp": "2026-12-24T12:33:05.860Z"
   }
 ]
