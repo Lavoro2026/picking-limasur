@@ -1566,5 +1566,21 @@
     "unds": 37,
     "n_orden": 0,
     "timestamp": "2026-12-24T12:05:27.216Z"
+  },
+  {
+    "placa": "F3M892",
+    "familia": "D",
+    "picador": "GALVEZ MESIAS ISMAEL FABRIZIO",
+    "nombre": "GALVEZ MESIAS ISMAEL FABRIZIO",
+    "controlador": "0",
+    "kg": 244.15,
+    "kg_regular": 244.15,
+    "zona": "A",
+    "material": "1050243",
+    "denominacion": "ARUBA REFR. RED PUNCH 400MLX12U",
+    "cajas": 27,
+    "unds": 21,
+    "n_orden": 0,
+    "timestamp": "2026-12-24T12:05:44.022Z"
   }
 ]
