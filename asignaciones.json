@@ -974,5 +974,21 @@
     "unds": 0,
     "n_orden": 0,
     "timestamp": "2026-12-24T10:25:37.810Z"
+  },
+  {
+    "placa": "AWC785",
+    "familia": "C",
+    "picador": "CHALCO LEON WALTER HUGO",
+    "nombre": "CHALCO LEON WALTER HUGO",
+    "controlador": "0",
+    "kg": 1452.17,
+    "kg_regular": 523.37,
+    "zona": "B",
+    "material": "1004903",
+    "denominacion": "PURA VIDA AGUA DE MESA SIN GAS X 3L",
+    "cajas": 117,
+    "unds": 16,
+    "n_orden": 0,
+    "timestamp": "2026-12-24T10:25:50.412Z"
   }
 ]
