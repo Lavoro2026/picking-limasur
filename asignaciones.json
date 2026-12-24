@@ -1646,5 +1646,21 @@
     "unds": 10,
     "n_orden": 0,
     "timestamp": "2026-12-24T12:31:08.320Z"
+  },
+  {
+    "placa": "C5R934",
+    "familia": "D",
+    "picador": "BAUTISTA ORTIZ JUAN JOSE",
+    "nombre": "BAUTISTA ORTIZ JUAN JOSE",
+    "controlador": "0",
+    "kg": 108.81,
+    "kg_regular": 108.81,
+    "zona": "C",
+    "material": "1004787",
+    "denominacion": "GLORIA BEB.CHICHA MORADA 400MLX16UND PET",
+    "cajas": 16,
+    "unds": 29,
+    "n_orden": 0,
+    "timestamp": "2026-12-24T12:31:19.911Z"
   }
 ]
