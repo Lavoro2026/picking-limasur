@@ -12550,25 +12550,19 @@
     },
     "2026-12-23": {
       "fecha": "23/12/2026",
-      "total_kg": 5108.35,
-      "total_kg_regular": 1563.27,
-      "total_cajas": 400,
-      "total_pickers": 3,
-      "total_placas": 5,
+      "total_kg": 5174.23,
+      "total_kg_regular": 1920.33,
+      "total_cajas": 423,
+      "total_pickers": 1,
+      "total_placas": 2,
       "pickers": [
-        "CASTILLO TINUCO ALEJANDRO",
-        "CORDOVA QUISPE ISAC PLACIDO",
-        "CARHUAPOMA GOSURE, ALVARO"
+        "ACEVEDO LEUYACC JHOSTIN FABIAN"
       ],
       "por_familia": {
-        "C": 3258.01,
-        "B": 1850.34
+        "C": 5174.23
       },
       "por_almacen": {
-        "A": 3541.39,
-        "E": 499.46,
-        "C": 543.35,
-        "F": 524.15
+        "E": 5174.23
       }
     },
     "2026-09-24": {
