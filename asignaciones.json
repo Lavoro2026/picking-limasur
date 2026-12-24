@@ -1262,5 +1262,21 @@
     "unds": 57,
     "n_orden": 0,
     "timestamp": "2026-12-24T10:58:52.487Z"
+  },
+  {
+    "placa": "ANE848",
+    "familia": "B",
+    "picador": "OCAMPO FARFAN FELIX FERNANDO",
+    "nombre": "OCAMPO FARFAN FELIX FERNANDO",
+    "controlador": "0",
+    "kg": 77.22,
+    "kg_regular": 8.09,
+    "zona": "F",
+    "material": "1040085",
+    "denominacion": "GLORIA BEB NARANJ 1.5L TTS CJAX8U",
+    "cajas": 4,
+    "unds": 31,
+    "n_orden": 0,
+    "timestamp": "2026-12-24T10:59:02.688Z"
   }
 ]
