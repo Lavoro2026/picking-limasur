@@ -526,5 +526,21 @@
     "unds": 41,
     "n_orden": 0,
     "timestamp": "2026-12-24T09:59:09.654Z"
+  },
+  {
+    "placa": "ATB831",
+    "familia": "E",
+    "picador": "DEL AGUILA RUIZ ISAAC ISAIAS",
+    "nombre": "DEL AGUILA RUIZ ISAAC ISAIAS",
+    "controlador": "0",
+    "kg": 237.12,
+    "kg_regular": 33.8,
+    "zona": "C",
+    "material": "1003251",
+    "denominacion": "GLORIA GRIEGO YOG MIEL C/SOB X128GRX24U",
+    "cajas": 32,
+    "unds": 76,
+    "n_orden": 0,
+    "timestamp": "2026-12-24T09:59:23.864Z"
   }
 ]
