@@ -1422,5 +1422,21 @@
     "unds": 7,
     "n_orden": 0,
     "timestamp": "2026-12-24T12:03:37.809Z"
+  },
+  {
+    "placa": "A7Y808",
+    "familia": "D",
+    "picador": "GALVEZ MESIAS ISMAEL FABRIZIO",
+    "nombre": "GALVEZ MESIAS ISMAEL FABRIZIO",
+    "controlador": "0",
+    "kg": 219.97,
+    "kg_regular": 219.97,
+    "zona": "D",
+    "material": "1005251",
+    "denominacion": "ARUBA REFRESCO CITRUS PUNCH 1.5 LX6U",
+    "cajas": 17,
+    "unds": 5,
+    "n_orden": 0,
+    "timestamp": "2026-12-24T12:03:47.073Z"
   }
 ]
