@@ -1246,5 +1246,21 @@
     "unds": 230,
     "n_orden": 0,
     "timestamp": "2026-12-24T10:58:39.473Z"
+  },
+  {
+    "placa": "AVA931",
+    "familia": "B",
+    "picador": "OCAMPO FARFAN FELIX FERNANDO",
+    "nombre": "OCAMPO FARFAN FELIX FERNANDO",
+    "controlador": "0",
+    "kg": 34.66,
+    "kg_regular": 6.24,
+    "zona": "F",
+    "material": "1050173",
+    "denominacion": "GLORIA ZEROLACT UHT SIN LACT 946ML TTP",
+    "cajas": 0,
+    "unds": 57,
+    "n_orden": 0,
+    "timestamp": "2026-12-24T10:58:52.487Z"
   }
 ]
