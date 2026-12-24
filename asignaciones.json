@@ -1358,5 +1358,21 @@
     "unds": 30,
     "n_orden": 0,
     "timestamp": "2026-12-24T12:02:28.118Z"
+  },
+  {
+    "placa": "ACX716",
+    "familia": "D",
+    "picador": "GALVEZ MESIAS ISMAEL FABRIZIO",
+    "nombre": "GALVEZ MESIAS ISMAEL FABRIZIO",
+    "controlador": "0",
+    "kg": 117.67,
+    "kg_regular": 117.67,
+    "zona": "F",
+    "material": "1004785",
+    "denominacion": "GLORIA BEB CHICHA MORADA X3LTX4BO PET",
+    "cajas": 20,
+    "unds": 20,
+    "n_orden": 0,
+    "timestamp": "2026-12-24T12:03:10.548Z"
   }
 ]
