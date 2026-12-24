@@ -14,5 +14,21 @@
     "unds": 10,
     "n_orden": 0,
     "timestamp": "2026-12-24T07:42:10.681Z"
+  },
+  {
+    "placa": "AHX902",
+    "familia": "C",
+    "picador": "ACEVEDO LEUYACC JHOSTIN FABIAN",
+    "nombre": "ACEVEDO LEUYACC JHOSTIN FABIAN",
+    "controlador": "0",
+    "kg": 1847.94,
+    "kg_regular": 758.14,
+    "zona": "E",
+    "material": "1004903",
+    "denominacion": "PURA VIDA AGUA DE MESA SIN GAS X 3L",
+    "cajas": 148,
+    "unds": 3,
+    "n_orden": 0,
+    "timestamp": "2026-12-24T07:42:25.610Z"
   }
 ]
