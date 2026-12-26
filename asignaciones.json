@@ -1310,5 +1310,21 @@
     "unds": 136,
     "n_orden": 0,
     "timestamp": "2026-12-26T08:48:10.391Z"
+  },
+  {
+    "placa": "AVA931",
+    "familia": "B",
+    "picador": "SANCHEZ ABANTO OSMAR",
+    "nombre": "SANCHEZ ABANTO OSMAR",
+    "controlador": "0",
+    "kg": 46.3,
+    "kg_regular": 17.74,
+    "zona": "F",
+    "material": "1001705",
+    "denominacion": "GLORIA UHT NIÑOS CHOCO 180MLX24TTS 6PK",
+    "cajas": 3,
+    "unds": 27,
+    "n_orden": 0,
+    "timestamp": "2026-12-26T08:48:13.880Z"
   }
 ]
