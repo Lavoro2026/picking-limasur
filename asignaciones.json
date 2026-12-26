@@ -1198,5 +1198,21 @@
     "unds": 68,
     "n_orden": 0,
     "timestamp": "2026-12-26T08:42:50.481Z"
+  },
+  {
+    "placa": "ACLV15",
+    "familia": "F",
+    "picador": "MONDRAGON OCMIN LUIS ALBERTO",
+    "nombre": "MONDRAGON OCMIN LUIS ALBERTO",
+    "controlador": "0",
+    "kg": 46.12,
+    "kg_regular": 46.12,
+    "zona": "F",
+    "material": "1003715",
+    "denominacion": "GLORIA MANTEQUILLA POTE X 390GR",
+    "cajas": 2,
+    "unds": 102,
+    "n_orden": 0,
+    "timestamp": "2026-12-26T08:42:59.940Z"
   }
 ]
