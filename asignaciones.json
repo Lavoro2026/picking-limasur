@@ -2766,5 +2766,21 @@
     "unds": 2,
     "n_orden": 0,
     "timestamp": "2026-12-26T11:18:46.779Z"
+  },
+  {
+    "placa": "F7X829",
+    "familia": "D",
+    "picador": "VASQUEZ LIÑAN LUIS MANUEL",
+    "nombre": "VASQUEZ LIÑAN LUIS MANUEL",
+    "controlador": "0",
+    "kg": 123.36,
+    "kg_regular": 123.36,
+    "zona": "D",
+    "material": "1003335",
+    "denominacion": "YOFRESH LECH FERMENTADA 320G PQX6 LUCUMA",
+    "cajas": 14,
+    "unds": 25,
+    "n_orden": 0,
+    "timestamp": "2026-12-26T11:18:55.795Z"
   }
 ]
