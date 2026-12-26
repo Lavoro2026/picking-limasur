@@ -3294,5 +3294,21 @@
     "unds": 66,
     "n_orden": 0,
     "timestamp": "2026-12-26T11:43:26.250Z"
+  },
+  {
+    "placa": "T6F869",
+    "familia": "E",
+    "picador": "DEL AGUILA RUIZ ISAAC ISAIAS",
+    "nombre": "DEL AGUILA RUIZ ISAAC ISAIAS",
+    "controlador": "0",
+    "kg": 143.77,
+    "kg_regular": 3.61,
+    "zona": "F",
+    "material": "1002745",
+    "denominacion": "GLORIA YOGURT BATTIMI  146 PQTX24 VAINI",
+    "cajas": 21,
+    "unds": 37,
+    "n_orden": 0,
+    "timestamp": "2026-12-26T11:43:42.045Z"
   }
 ]
