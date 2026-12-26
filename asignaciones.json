@@ -2398,5 +2398,21 @@
     "unds": 23,
     "n_orden": 0,
     "timestamp": "2026-12-26T09:49:48.685Z"
+  },
+  {
+    "placa": "AVA931",
+    "familia": "D",
+    "picador": "ALBINO TITO ANDREW ABDUL",
+    "nombre": "ALBINO TITO ANDREW ABDUL",
+    "controlador": "0",
+    "kg": 65.41,
+    "kg_regular": 65.41,
+    "zona": "F",
+    "material": "1005251",
+    "denominacion": "ARUBA REFRESCO CITRUS PUNCH 1.5 LX6U",
+    "cajas": 6,
+    "unds": 1,
+    "n_orden": 0,
+    "timestamp": "2026-12-26T09:58:23.556Z"
   }
 ]
