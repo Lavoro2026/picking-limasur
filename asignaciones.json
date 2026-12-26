@@ -526,5 +526,21 @@
     "unds": 13,
     "n_orden": 0,
     "timestamp": "2026-12-26T07:18:05.633Z"
+  },
+  {
+    "placa": "C3Q769",
+    "familia": "D",
+    "picador": "ALBINO TITO ANDREW ABDUL",
+    "nombre": "ALBINO TITO ANDREW ABDUL",
+    "controlador": "0",
+    "kg": 56.35,
+    "kg_regular": 56.35,
+    "zona": "C",
+    "material": "1050245",
+    "denominacion": "ARUBA TE VERDE LIMON X400MLX12 PET",
+    "cajas": 8,
+    "unds": 17,
+    "n_orden": 0,
+    "timestamp": "2026-12-26T07:18:18.030Z"
   }
 ]
