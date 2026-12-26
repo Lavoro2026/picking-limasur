@@ -446,5 +446,21 @@
     "unds": 65,
     "n_orden": 0,
     "timestamp": "2026-12-26T07:04:57.840Z"
+  },
+  {
+    "placa": "CKI862",
+    "familia": "F",
+    "picador": "MONDRAGON OCMIN LUIS ALBERTO",
+    "nombre": "MONDRAGON OCMIN LUIS ALBERTO",
+    "controlador": "0",
+    "kg": 52.35,
+    "kg_regular": 52.35,
+    "zona": "C",
+    "material": "1003105",
+    "denominacion": "GLORIA YOG.PAR.DESC.DURAZNO X180GX24U",
+    "cajas": 8,
+    "unds": 179,
+    "n_orden": 0,
+    "timestamp": "2026-12-26T07:05:14.861Z"
   }
 ]
