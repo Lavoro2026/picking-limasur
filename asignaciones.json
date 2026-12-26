@@ -1038,5 +1038,21 @@
     "unds": 46,
     "n_orden": 0,
     "timestamp": "2026-12-26T08:08:30.799Z"
+  },
+  {
+    "placa": "AZG758",
+    "familia": "F",
+    "picador": "MONDRAGON OCMIN LUIS ALBERTO",
+    "nombre": "MONDRAGON OCMIN LUIS ALBERTO",
+    "controlador": "0",
+    "kg": 82.14,
+    "kg_regular": 82.14,
+    "zona": "E",
+    "material": "1003107",
+    "denominacion": "GLORIA YOG.PAR.DESC.VAINILLA X180GX24U",
+    "cajas": 18,
+    "unds": 107,
+    "n_orden": 0,
+    "timestamp": "2026-12-26T08:08:32.441Z"
   }
 ]
