@@ -2350,5 +2350,21 @@
     "unds": 28,
     "n_orden": 0,
     "timestamp": "2026-12-26T09:36:25.676Z"
+  },
+  {
+    "placa": "T6F869",
+    "familia": "D",
+    "picador": "ALBINO TITO ANDREW ABDUL",
+    "nombre": "ALBINO TITO ANDREW ABDUL",
+    "controlador": "0",
+    "kg": 48.64,
+    "kg_regular": 48.64,
+    "zona": "F",
+    "material": "1050243",
+    "denominacion": "ARUBA REFR. RED PUNCH 400MLX12U",
+    "cajas": 5,
+    "unds": 25,
+    "n_orden": 0,
+    "timestamp": "2026-12-26T09:36:35.815Z"
   }
 ]
