@@ -510,5 +510,21 @@
     "unds": 116,
     "n_orden": 0,
     "timestamp": "2026-12-26T07:06:03.560Z"
+  },
+  {
+    "placa": "AMF737",
+    "familia": "D",
+    "picador": "ALBINO TITO ANDREW ABDUL",
+    "nombre": "ALBINO TITO ANDREW ABDUL",
+    "controlador": "0",
+    "kg": 16.28,
+    "kg_regular": 16.28,
+    "zona": "C",
+    "material": "1050239",
+    "denominacion": "ARUBA REFR. CITRUS PUNCH 400MLX12U",
+    "cajas": 1,
+    "unds": 13,
+    "n_orden": 0,
+    "timestamp": "2026-12-26T07:18:05.633Z"
   }
 ]
