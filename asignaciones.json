@@ -542,5 +542,21 @@
     "unds": 17,
     "n_orden": 0,
     "timestamp": "2026-12-26T07:18:18.030Z"
+  },
+  {
+    "placa": "ATB831",
+    "familia": "D",
+    "picador": "ALBINO TITO ANDREW ABDUL",
+    "nombre": "ALBINO TITO ANDREW ABDUL",
+    "controlador": "0",
+    "kg": 121.53,
+    "kg_regular": 121.53,
+    "zona": "C",
+    "material": "1005255",
+    "denominacion": "ARUBA REFRESCO CITRUS PUNCH 600 MLX6U",
+    "cajas": 8,
+    "unds": 10,
+    "n_orden": 0,
+    "timestamp": "2026-12-26T07:18:35.293Z"
   }
 ]
