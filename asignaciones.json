@@ -1742,5 +1742,21 @@
     "unds": 66,
     "n_orden": 0,
     "timestamp": "2026-12-26T08:52:30.537Z"
+  },
+  {
+    "placa": "V2F841",
+    "familia": "F",
+    "picador": "QUISPE HILARIO, JHONYFER TOWMLEE",
+    "nombre": "QUISPE HILARIO, JHONYFER TOWMLEE",
+    "controlador": "0",
+    "kg": 5.48,
+    "kg_regular": 5.48,
+    "zona": "A",
+    "material": "1003723",
+    "denominacion": "GLORIA MANTEQUILLA X 90GRX48U BARRA",
+    "cajas": 0,
+    "unds": 42,
+    "n_orden": 0,
+    "timestamp": "2026-12-26T08:52:40.020Z"
   }
 ]
