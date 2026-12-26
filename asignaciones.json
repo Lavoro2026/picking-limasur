@@ -2126,5 +2126,21 @@
     "unds": 2,
     "n_orden": 0,
     "timestamp": "2026-12-26T09:29:23.673Z"
+  },
+  {
+    "placa": "AZG758",
+    "familia": "C",
+    "picador": "GONZALES PACAYA, DANIEL ADRIANO",
+    "nombre": "GONZALES PACAYA, DANIEL ADRIANO",
+    "controlador": "0",
+    "kg": 534.12,
+    "kg_regular": 534.12,
+    "zona": "E",
+    "material": "1005247",
+    "denominacion": "TAMPICO REF CITRUS PUNCH 3L PQTX4UND",
+    "cajas": 48,
+    "unds": 2,
+    "n_orden": 0,
+    "timestamp": "2026-12-26T09:29:30.201Z"
   }
 ]
