@@ -1790,5 +1790,21 @@
     "unds": 86,
     "n_orden": 0,
     "timestamp": "2026-12-26T08:53:01.027Z"
+  },
+  {
+    "placa": "AHX902",
+    "familia": "D",
+    "picador": "ALBINO TITO ANDREW ABDUL",
+    "nombre": "ALBINO TITO ANDREW ABDUL",
+    "controlador": "0",
+    "kg": 140.32,
+    "kg_regular": 140.32,
+    "zona": "E",
+    "material": "1005957",
+    "denominacion": "SHAKE UHT CAPUCCINO 320 ML BOT PR",
+    "cajas": 16,
+    "unds": 28,
+    "n_orden": 0,
+    "timestamp": "2026-12-26T09:00:33.329Z"
   }
 ]
