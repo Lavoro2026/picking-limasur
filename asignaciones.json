@@ -2926,5 +2926,21 @@
     "unds": 82,
     "n_orden": 0,
     "timestamp": "2026-12-26T11:38:15.778Z"
+  },
+  {
+    "placa": "P4A742",
+    "familia": "E",
+    "picador": "DEL AGUILA RUIZ ISAAC ISAIAS",
+    "nombre": "DEL AGUILA RUIZ ISAAC ISAIAS",
+    "controlador": "0",
+    "kg": 244.63,
+    "kg_regular": 27.49,
+    "zona": "A",
+    "material": "1003133",
+    "denominacion": "GLORIA YOGURT PARC. DESLACT. FRESA 1KG",
+    "cajas": 36,
+    "unds": 74,
+    "n_orden": 0,
+    "timestamp": "2026-12-26T11:38:25.994Z"
   }
 ]
