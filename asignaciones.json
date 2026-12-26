@@ -142,5 +142,21 @@
     "unds": 268,
     "n_orden": 0,
     "timestamp": "2026-12-26T05:52:55.578Z"
+  },
+  {
+    "placa": "AXH708",
+    "familia": "B",
+    "picador": "CASTILLO TINUCO ALEJANDRO",
+    "nombre": "CASTILLO TINUCO ALEJANDRO",
+    "controlador": "0",
+    "kg": 625.83,
+    "kg_regular": 106.25,
+    "zona": "A",
+    "material": "1004553",
+    "denominacion": "GLORIA LECHE CONDENSADA PD90G DOYPACKX24",
+    "cajas": 40,
+    "unds": 189,
+    "n_orden": 0,
+    "timestamp": "2026-12-26T05:53:10.692Z"
   }
 ]
