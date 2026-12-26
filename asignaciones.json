@@ -286,5 +286,21 @@
     "unds": 184,
     "n_orden": 0,
     "timestamp": "2026-12-26T06:24:27.062Z"
+  },
+  {
+    "placa": "D7L941",
+    "familia": "B",
+    "picador": "PARIONA BEDON, GUSTAVO LEONIDES",
+    "nombre": "PARIONA BEDON, GUSTAVO LEONIDES",
+    "controlador": "0",
+    "kg": 513.93,
+    "kg_regular": 41.66,
+    "zona": "B",
+    "material": "507337",
+    "denominacion": "CARTAVIO AZUCAR BLANCA X 1 KG X 25 BOL",
+    "cajas": 34,
+    "unds": 167,
+    "n_orden": 0,
+    "timestamp": "2026-12-26T06:24:35.770Z"
   }
 ]
