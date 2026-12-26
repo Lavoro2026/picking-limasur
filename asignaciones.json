@@ -2638,5 +2638,21 @@
     "unds": 22,
     "n_orden": 0,
     "timestamp": "2026-12-26T11:15:02.911Z"
+  },
+  {
+    "placa": "CPH810",
+    "familia": "D",
+    "picador": "VASQUEZ LIÑAN LUIS MANUEL",
+    "nombre": "VASQUEZ LIÑAN LUIS MANUEL",
+    "controlador": "0",
+    "kg": 61.56,
+    "kg_regular": 61.56,
+    "zona": "F",
+    "material": "1005187",
+    "denominacion": "SAN MATEO AGUA SIN GAS 350ML X15UND",
+    "cajas": 11,
+    "unds": 6,
+    "n_orden": 0,
+    "timestamp": "2026-12-26T11:17:20.154Z"
   }
 ]
