@@ -1134,5 +1134,21 @@
     "unds": 0,
     "n_orden": 0,
     "timestamp": "2026-12-26T08:16:23.859Z"
+  },
+  {
+    "placa": "ARD784",
+    "familia": "D",
+    "picador": "ALBINO TITO ANDREW ABDUL",
+    "nombre": "ALBINO TITO ANDREW ABDUL",
+    "controlador": "0",
+    "kg": 113.76,
+    "kg_regular": 113.76,
+    "zona": "D",
+    "material": "1005241",
+    "denominacion": "TAMPICO REF CITRUS PUNCH 600ML PQTX6UND",
+    "cajas": 30,
+    "unds": 0,
+    "n_orden": 0,
+    "timestamp": "2026-12-26T08:16:33.877Z"
   }
 ]
