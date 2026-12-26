@@ -1502,5 +1502,21 @@
     "unds": 50,
     "n_orden": 0,
     "timestamp": "2026-12-26T08:49:40.390Z"
+  },
+  {
+    "placa": "ANI940",
+    "familia": "F",
+    "picador": "VILLACORTA PARIOMA, OMAR IVAN",
+    "nombre": "VILLACORTA PARIOMA, OMAR IVAN",
+    "controlador": "0",
+    "kg": 57.65,
+    "kg_regular": 57.65,
+    "zona": "B",
+    "material": "1003105",
+    "denominacion": "GLORIA YOG.PAR.DESC.DURAZNO X180GX24U",
+    "cajas": 12,
+    "unds": 99,
+    "n_orden": 0,
+    "timestamp": "2026-12-26T08:49:51.605Z"
   }
 ]
