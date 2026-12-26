@@ -1534,5 +1534,21 @@
     "unds": 128,
     "n_orden": 0,
     "timestamp": "2026-12-26T08:50:08.782Z"
+  },
+  {
+    "placa": "Z6N770",
+    "familia": "F",
+    "picador": "QUISPE HILARIO, JHONYFER TOWMLEE",
+    "nombre": "QUISPE HILARIO, JHONYFER TOWMLEE",
+    "controlador": "0",
+    "kg": 18.47,
+    "kg_regular": 18.47,
+    "zona": "F",
+    "material": "1003113",
+    "denominacion": "GLORIA YOG.PAR.DESC.VAINILLA X6UX500G",
+    "cajas": 3,
+    "unds": 54,
+    "n_orden": 0,
+    "timestamp": "2026-12-26T08:50:13.432Z"
   }
 ]
