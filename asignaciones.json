@@ -2382,5 +2382,21 @@
     "unds": 11,
     "n_orden": 0,
     "timestamp": "2026-12-26T09:36:41.568Z"
+  },
+  {
+    "placa": "ANE848",
+    "familia": "D",
+    "picador": "ALBINO TITO ANDREW ABDUL",
+    "nombre": "ALBINO TITO ANDREW ABDUL",
+    "controlador": "0",
+    "kg": 92.31,
+    "kg_regular": 92.31,
+    "zona": "F",
+    "material": "1004787",
+    "denominacion": "GLORIA BEB.CHICHA MORADA 400MLX16UND PET",
+    "cajas": 16,
+    "unds": 23,
+    "n_orden": 0,
+    "timestamp": "2026-12-26T09:49:48.685Z"
   }
 ]
