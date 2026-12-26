@@ -2030,5 +2030,21 @@
     "unds": 106,
     "n_orden": 0,
     "timestamp": "2026-12-26T09:20:13.837Z"
+  },
+  {
+    "placa": "V2F841",
+    "familia": "B",
+    "picador": "OCAMPO FARFAN FELIX FERNANDO",
+    "nombre": "OCAMPO FARFAN FELIX FERNANDO",
+    "controlador": "0",
+    "kg": 810.12,
+    "kg_regular": 2.69,
+    "zona": "A",
+    "material": "1003893",
+    "denominacion": "BONLE MANJARBLANCO DISPLAYX 200GRX50U",
+    "cajas": 62,
+    "unds": 30,
+    "n_orden": 0,
+    "timestamp": "2026-12-26T09:20:19.969Z"
   }
 ]
