@@ -1054,5 +1054,21 @@
     "unds": 107,
     "n_orden": 0,
     "timestamp": "2026-12-26T08:08:32.441Z"
+  },
+  {
+    "placa": "ARZ862",
+    "familia": "B",
+    "picador": "CASTILLO TINUCO ALEJANDRO",
+    "nombre": "CASTILLO TINUCO ALEJANDRO",
+    "controlador": "0",
+    "kg": 255.53,
+    "kg_regular": 74.11,
+    "zona": "E",
+    "material": "1007119",
+    "denominacion": "GLORIA PANETON BOLSAX900GRX6UND NAVIDAD",
+    "cajas": 13,
+    "unds": 203,
+    "n_orden": 0,
+    "timestamp": "2026-12-26T08:08:54.664Z"
   }
 ]
