@@ -1774,5 +1774,21 @@
     "unds": 124,
     "n_orden": 0,
     "timestamp": "2026-12-26T08:52:49.644Z"
+  },
+  {
+    "placa": "ASA790",
+    "familia": "F",
+    "picador": "QUISPE HILARIO, JHONYFER TOWMLEE",
+    "nombre": "QUISPE HILARIO, JHONYFER TOWMLEE",
+    "controlador": "0",
+    "kg": 28.14,
+    "kg_regular": 28.14,
+    "zona": "A",
+    "material": "1003105",
+    "denominacion": "GLORIA YOG.PAR.DESC.DURAZNO X180GX24U",
+    "cajas": 3,
+    "unds": 86,
+    "n_orden": 0,
+    "timestamp": "2026-12-26T08:53:01.027Z"
   }
 ]
