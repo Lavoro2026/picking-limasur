@@ -94,5 +94,21 @@
     "unds": 177,
     "n_orden": 0,
     "timestamp": "2026-12-28T05:53:07.371Z"
+  },
+  {
+    "placa": "BKV855",
+    "familia": "B",
+    "picador": "OCAMPO FARFAN FELIX FERNANDO",
+    "nombre": "OCAMPO FARFAN FELIX FERNANDO",
+    "controlador": "0",
+    "kg": 714.55,
+    "kg_regular": 96.68,
+    "zona": "A",
+    "material": "1007119",
+    "denominacion": "GLORIA PANETON BOLSAX900GRX6UND NAVIDAD",
+    "cajas": 53,
+    "unds": 168,
+    "n_orden": 0,
+    "timestamp": "2026-12-28T05:53:15.830Z"
   }
 ]
