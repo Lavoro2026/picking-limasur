@@ -1182,5 +1182,21 @@
     "unds": 36,
     "n_orden": 0,
     "timestamp": "2026-12-28T09:47:05.345Z"
+  },
+  {
+    "placa": "C5G823",
+    "familia": "D",
+    "picador": "BAUTISTA ORTIZ JUAN JOSE",
+    "nombre": "BAUTISTA ORTIZ JUAN JOSE",
+    "controlador": "0",
+    "kg": 262.7,
+    "kg_regular": 262.7,
+    "zona": "B",
+    "material": "1004785",
+    "denominacion": "GLORIA BEB CHICHA MORADA X3LTX4BO PET",
+    "cajas": 29,
+    "unds": 26,
+    "n_orden": 0,
+    "timestamp": "2026-12-28T09:47:21.861Z"
   }
 ]
