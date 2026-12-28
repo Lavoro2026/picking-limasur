@@ -62,5 +62,21 @@
     "unds": 157,
     "n_orden": 0,
     "timestamp": "2026-12-28T05:44:13.990Z"
+  },
+  {
+    "placa": "V2F841",
+    "familia": "B",
+    "picador": "GONZALES PACAYA, DANIEL ADRIANO",
+    "nombre": "GONZALES PACAYA, DANIEL ADRIANO",
+    "controlador": "0",
+    "kg": 1362.13,
+    "kg_regular": 163.82,
+    "zona": "A",
+    "material": "507331",
+    "denominacion": "CARTAVIO AZUCAR RUBIA X 1 KG X 25 BOL",
+    "cajas": 121,
+    "unds": 29,
+    "n_orden": 0,
+    "timestamp": "2026-12-28T05:44:27.575Z"
   }
 ]
