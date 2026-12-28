@@ -1358,5 +1358,21 @@
     "unds": 33,
     "n_orden": 0,
     "timestamp": "2026-12-28T09:50:06.656Z"
+  },
+  {
+    "placa": "V2F841",
+    "familia": "D",
+    "picador": "VASQUEZ LIÑAN LUIS MANUEL",
+    "nombre": "VASQUEZ LIÑAN LUIS MANUEL",
+    "controlador": "0",
+    "kg": 109.04,
+    "kg_regular": 109.04,
+    "zona": "A",
+    "material": "1005241",
+    "denominacion": "TAMPICO REF CITRUS PUNCH 600ML PQTX6UND",
+    "cajas": 19,
+    "unds": 0,
+    "n_orden": 0,
+    "timestamp": "2026-12-28T09:50:23.438Z"
   }
 ]
