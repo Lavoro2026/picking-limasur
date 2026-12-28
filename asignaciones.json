@@ -1054,5 +1054,21 @@
     "unds": 194,
     "n_orden": 0,
     "timestamp": "2026-12-28T09:29:00.195Z"
+  },
+  {
+    "placa": "ASM812",
+    "familia": "B",
+    "picador": "GALVEZ MESIAS ISMAEL FABRIZIO",
+    "nombre": "GALVEZ MESIAS ISMAEL FABRIZIO",
+    "controlador": "0",
+    "kg": 320.58,
+    "kg_regular": 41.28,
+    "zona": "E",
+    "material": "1007119",
+    "denominacion": "GLORIA PANETON BOLSAX900GRX6UND NAVIDAD",
+    "cajas": 21,
+    "unds": 144,
+    "n_orden": 0,
+    "timestamp": "2026-12-28T09:29:07.961Z"
   }
 ]
