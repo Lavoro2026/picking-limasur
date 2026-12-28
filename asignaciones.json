@@ -798,5 +798,21 @@
     "unds": 191,
     "n_orden": 0,
     "timestamp": "2026-12-28T09:18:42.558Z"
+  },
+  {
+    "placa": "BVY737",
+    "familia": "B",
+    "picador": "SANCHEZ ABANTO OSMAR",
+    "nombre": "SANCHEZ ABANTO OSMAR",
+    "controlador": "0",
+    "kg": 632.38,
+    "kg_regular": 0,
+    "zona": "F",
+    "material": "1050167",
+    "denominacion": "GLORIA UHT ENTERA BOLSA X 800ML",
+    "cajas": 54,
+    "unds": 13,
+    "n_orden": 0,
+    "timestamp": "2026-12-28T09:20:26.030Z"
   }
 ]
