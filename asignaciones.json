@@ -1550,5 +1550,21 @@
     "unds": 32,
     "n_orden": 0,
     "timestamp": "2026-12-28T09:54:08.689Z"
+  },
+  {
+    "placa": "D9G880",
+    "familia": "C",
+    "picador": "VIZA QUISPE, JOEL ALEXANDER",
+    "nombre": "VIZA QUISPE, JOEL ALEXANDER",
+    "controlador": "0",
+    "kg": 1395.02,
+    "kg_regular": 447.64,
+    "zona": "E",
+    "material": "1004903",
+    "denominacion": "PURA VIDA AGUA DE MESA SIN GAS X 3L",
+    "cajas": 105,
+    "unds": 9,
+    "n_orden": 0,
+    "timestamp": "2026-12-28T09:54:19.398Z"
   }
 ]
