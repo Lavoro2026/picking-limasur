@@ -1070,5 +1070,21 @@
     "unds": 144,
     "n_orden": 0,
     "timestamp": "2026-12-28T09:29:07.961Z"
+  },
+  {
+    "placa": "D9G880",
+    "familia": "B",
+    "picador": "GALVEZ MESIAS ISMAEL FABRIZIO",
+    "nombre": "GALVEZ MESIAS ISMAEL FABRIZIO",
+    "controlador": "0",
+    "kg": 819,
+    "kg_regular": 73.86,
+    "zona": "E",
+    "material": "3759",
+    "denominacion": "GLORIA LECHE CONDENSADA PD 200GR DOYPACK",
+    "cajas": 65,
+    "unds": 215,
+    "n_orden": 0,
+    "timestamp": "2026-12-28T09:29:23.312Z"
   }
 ]
