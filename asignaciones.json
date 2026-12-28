@@ -510,5 +510,21 @@
     "unds": 27,
     "n_orden": 0,
     "timestamp": "2026-12-28T08:28:09.765Z"
+  },
+  {
+    "placa": "ATB831",
+    "familia": "D",
+    "picador": "ALBINO TITO ANDREW ABDUL",
+    "nombre": "ALBINO TITO ANDREW ABDUL",
+    "controlador": "0",
+    "kg": 40.71,
+    "kg_regular": 40.71,
+    "zona": "B",
+    "material": "1005069",
+    "denominacion": "UBA REFR. GRANADILLA PUNCH 3L X 4UND",
+    "cajas": 10,
+    "unds": 0,
+    "n_orden": 0,
+    "timestamp": "2026-12-28T08:28:22.274Z"
   }
 ]
