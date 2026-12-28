@@ -222,5 +222,21 @@
     "unds": 182,
     "n_orden": 0,
     "timestamp": "2026-12-28T06:29:18.507Z"
+  },
+  {
+    "placa": "P4A742",
+    "familia": "B",
+    "picador": "GONZALES PACAYA, DANIEL ADRIANO",
+    "nombre": "GONZALES PACAYA, DANIEL ADRIANO",
+    "controlador": "0",
+    "kg": 597.84,
+    "kg_regular": 83.08,
+    "zona": "B",
+    "material": "1007119",
+    "denominacion": "GLORIA PANETON BOLSAX900GRX6UND NAVIDAD",
+    "cajas": 40,
+    "unds": 219,
+    "n_orden": 0,
+    "timestamp": "2026-12-28T06:47:45.205Z"
   }
 ]
