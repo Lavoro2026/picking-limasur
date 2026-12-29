@@ -190,5 +190,21 @@
     "unds": 257,
     "n_orden": 0,
     "timestamp": "2026-12-29T06:55:11.621Z"
+  },
+  {
+    "placa": "CHX715",
+    "familia": "B",
+    "picador": "SANCHEZ ABANTO OSMAR",
+    "nombre": "SANCHEZ ABANTO OSMAR",
+    "controlador": "0",
+    "kg": 145.98,
+    "kg_regular": 13.51,
+    "zona": "C",
+    "material": "1003893",
+    "denominacion": "BONLE MANJARBLANCO DISPLAYX 200GRX50U",
+    "cajas": 8,
+    "unds": 79,
+    "n_orden": 0,
+    "timestamp": "2026-12-29T07:03:23.255Z"
   }
 ]
