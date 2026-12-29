@@ -366,5 +366,21 @@
     "unds": 266,
     "n_orden": 0,
     "timestamp": "2026-12-29T07:35:05.132Z"
+  },
+  {
+    "placa": "AZG758",
+    "familia": "B",
+    "picador": "CORDOVA QUISPE ISAC PLACIDO",
+    "nombre": "CORDOVA QUISPE ISAC PLACIDO",
+    "controlador": "0",
+    "kg": 663.63,
+    "kg_regular": 91.79,
+    "zona": "C",
+    "material": "507331",
+    "denominacion": "CARTAVIO AZUCAR RUBIA X 1 KG X 25 BOL",
+    "cajas": 54,
+    "unds": 195,
+    "n_orden": 0,
+    "timestamp": "2026-12-29T07:35:53.947Z"
   }
 ]
