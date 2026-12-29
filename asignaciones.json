@@ -46,5 +46,21 @@
     "unds": 199,
     "n_orden": 0,
     "timestamp": "2026-12-29T06:12:01.088Z"
+  },
+  {
+    "placa": "D7L941",
+    "familia": "B",
+    "picador": "OCAMPO FARFAN FELIX FERNANDO",
+    "nombre": "OCAMPO FARFAN FELIX FERNANDO",
+    "controlador": "0",
+    "kg": 566.02,
+    "kg_regular": 103.26,
+    "zona": "B",
+    "material": "1001507",
+    "denominacion": "BONLÉ CHOCOLATADA UHT X800 ML X12U BOLSA",
+    "cajas": 43,
+    "unds": 182,
+    "n_orden": 0,
+    "timestamp": "2026-12-29T06:12:05.581Z"
   }
 ]
