@@ -2734,5 +2734,21 @@
     "unds": 258,
     "n_orden": 0,
     "timestamp": "2026-12-29T10:46:42.547Z"
+  },
+  {
+    "placa": "V2F841",
+    "familia": "F",
+    "picador": "APAZA QUISPE JORGE LUIS",
+    "nombre": "APAZA QUISPE JORGE LUIS",
+    "controlador": "0",
+    "kg": 108.08,
+    "kg_regular": 108.08,
+    "zona": "B",
+    "material": "1003105",
+    "denominacion": "GLORIA YOG.PAR.DESC.DURAZNO X180GX24U",
+    "cajas": 22,
+    "unds": 127,
+    "n_orden": 0,
+    "timestamp": "2026-12-29T10:47:04.053Z"
   }
 ]
