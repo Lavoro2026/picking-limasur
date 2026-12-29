@@ -254,5 +254,21 @@
     "unds": 224,
     "n_orden": 0,
     "timestamp": "2026-12-29T07:04:16.130Z"
+  },
+  {
+    "placa": "W6L701",
+    "familia": "B",
+    "picador": "GONZALES PACAYA, DANIEL ADRIANO",
+    "nombre": "GONZALES PACAYA, DANIEL ADRIANO",
+    "controlador": "0",
+    "kg": 551.84,
+    "kg_regular": 100.56,
+    "zona": "A",
+    "material": "3759",
+    "denominacion": "GLORIA LECHE CONDENSADA PD 200GR DOYPACK",
+    "cajas": 31,
+    "unds": 283,
+    "n_orden": 0,
+    "timestamp": "2026-12-29T07:04:23.558Z"
   }
 ]
