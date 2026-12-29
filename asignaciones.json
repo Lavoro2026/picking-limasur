@@ -382,5 +382,21 @@
     "unds": 195,
     "n_orden": 0,
     "timestamp": "2026-12-29T07:35:53.947Z"
+  },
+  {
+    "placa": "V2F841",
+    "familia": "B",
+    "picador": "CORDOVA QUISPE ISAC PLACIDO",
+    "nombre": "CORDOVA QUISPE ISAC PLACIDO",
+    "controlador": "0",
+    "kg": 800.05,
+    "kg_regular": 120.1,
+    "zona": "B",
+    "material": "3759",
+    "denominacion": "GLORIA LECHE CONDENSADA PD 200GR DOYPACK",
+    "cajas": 55,
+    "unds": 266,
+    "n_orden": 0,
+    "timestamp": "2026-12-29T07:36:03.120Z"
   }
 ]
