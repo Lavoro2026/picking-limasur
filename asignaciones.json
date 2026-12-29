@@ -2830,5 +2830,21 @@
     "unds": 222,
     "n_orden": 0,
     "timestamp": "2026-12-29T10:48:20.557Z"
+  },
+  {
+    "placa": "D3L703",
+    "familia": "F",
+    "picador": "VIZA QUISPE, JOEL ALEXANDER",
+    "nombre": "VIZA QUISPE, JOEL ALEXANDER",
+    "controlador": "0",
+    "kg": 83.8,
+    "kg_regular": 83.8,
+    "zona": "E",
+    "material": "1003105",
+    "denominacion": "GLORIA YOG.PAR.DESC.DURAZNO X180GX24U",
+    "cajas": 14,
+    "unds": 139,
+    "n_orden": 0,
+    "timestamp": "2026-12-29T10:54:12.146Z"
   }
 ]
