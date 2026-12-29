@@ -990,5 +990,21 @@
     "unds": 181,
     "n_orden": 0,
     "timestamp": "2026-12-29T09:08:56.256Z"
+  },
+  {
+    "placa": "D9G880",
+    "familia": "B",
+    "picador": "OCAMPO FARFAN FELIX FERNANDO",
+    "nombre": "OCAMPO FARFAN FELIX FERNANDO",
+    "controlador": "0",
+    "kg": 755.05,
+    "kg_regular": 96.77,
+    "zona": "E",
+    "material": "507331",
+    "denominacion": "CARTAVIO AZUCAR RUBIA X 1 KG X 25 BOL",
+    "cajas": 56,
+    "unds": 227,
+    "n_orden": 0,
+    "timestamp": "2026-12-29T09:09:08.279Z"
   }
 ]
