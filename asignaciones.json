@@ -894,5 +894,21 @@
     "unds": 209,
     "n_orden": 0,
     "timestamp": "2026-12-29T08:59:31.332Z"
+  },
+  {
+    "placa": "ASM812",
+    "familia": "B",
+    "picador": "GONZALES PACAYA, DANIEL ADRIANO",
+    "nombre": "GONZALES PACAYA, DANIEL ADRIANO",
+    "controlador": "0",
+    "kg": 455.87,
+    "kg_regular": 24.62,
+    "zona": "E",
+    "material": "1001507",
+    "denominacion": "BONLÉ CHOCOLATADA UHT X800 ML X12U BOLSA",
+    "cajas": 33,
+    "unds": 146,
+    "n_orden": 0,
+    "timestamp": "2026-12-29T09:02:09.877Z"
   }
 ]
