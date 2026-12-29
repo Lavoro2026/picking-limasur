@@ -974,5 +974,21 @@
     "unds": 287,
     "n_orden": 0,
     "timestamp": "2026-12-29T09:05:48.656Z"
+  },
+  {
+    "placa": "D3L703",
+    "familia": "B",
+    "picador": "OCAMPO FARFAN FELIX FERNANDO",
+    "nombre": "OCAMPO FARFAN FELIX FERNANDO",
+    "controlador": "0",
+    "kg": 474.27,
+    "kg_regular": 52.11,
+    "zona": "E",
+    "material": "1006123",
+    "denominacion": "CHICOLAC UHT CHOCOLATE 180ML TTSX25 4-6P",
+    "cajas": 34,
+    "unds": 181,
+    "n_orden": 0,
+    "timestamp": "2026-12-29T09:08:56.256Z"
   }
 ]
