@@ -2686,5 +2686,21 @@
     "unds": 183,
     "n_orden": 0,
     "timestamp": "2026-12-29T10:45:55.783Z"
+  },
+  {
+    "placa": "P4A742",
+    "familia": "F",
+    "picador": "APAZA QUISPE JORGE LUIS",
+    "nombre": "APAZA QUISPE JORGE LUIS",
+    "controlador": "0",
+    "kg": 112.89,
+    "kg_regular": 112.89,
+    "zona": "A",
+    "material": "1004551",
+    "denominacion": "GLORIA CREMA DE LECHE UHTX200ML TTSX24UN",
+    "cajas": 12,
+    "unds": 200,
+    "n_orden": 0,
+    "timestamp": "2026-12-29T10:46:13.091Z"
   }
 ]
