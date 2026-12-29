@@ -2174,5 +2174,21 @@
     "unds": 5,
     "n_orden": 0,
     "timestamp": "2026-12-29T10:17:47.894Z"
+  },
+  {
+    "placa": "Z6N770",
+    "familia": "C",
+    "picador": "VIZA QUISPE, JOEL ALEXANDER",
+    "nombre": "VIZA QUISPE, JOEL ALEXANDER",
+    "controlador": "0",
+    "kg": 661.6,
+    "kg_regular": 661.6,
+    "zona": "G",
+    "material": "1005271",
+    "denominacion": "SAN MATEO AGUA SIN GAS PET 600ML X15UND",
+    "cajas": 48,
+    "unds": 11,
+    "n_orden": 0,
+    "timestamp": "2026-12-29T10:19:59.521Z"
   }
 ]
