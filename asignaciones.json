@@ -1070,5 +1070,21 @@
     "unds": 125,
     "n_orden": 0,
     "timestamp": "2026-12-29T09:36:08.846Z"
+  },
+  {
+    "placa": "AWH909",
+    "familia": "B",
+    "picador": "GALVEZ MESIAS ISMAEL FABRIZIO",
+    "nombre": "GALVEZ MESIAS ISMAEL FABRIZIO",
+    "controlador": "0",
+    "kg": 1686.1,
+    "kg_regular": 104.37,
+    "zona": "E",
+    "material": "1001917",
+    "denominacion": "BONLÉ MEZ. LAC POLVO DOYPACK 345G X15UND",
+    "cajas": 148,
+    "unds": 119,
+    "n_orden": 0,
+    "timestamp": "2026-12-29T09:36:15.972Z"
   }
 ]
