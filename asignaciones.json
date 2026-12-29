@@ -2574,5 +2574,21 @@
     "unds": 6,
     "n_orden": 0,
     "timestamp": "2026-12-29T10:30:54.380Z"
+  },
+  {
+    "placa": "C2B801",
+    "familia": "D",
+    "picador": "BAUTISTA ORTIZ JUAN JOSE",
+    "nombre": "BAUTISTA ORTIZ JUAN JOSE",
+    "controlador": "0",
+    "kg": 450.59,
+    "kg_regular": 450.59,
+    "zona": "E",
+    "material": "1005251",
+    "denominacion": "ARUBA REFRESCO CITRUS PUNCH 1.5 LX6U",
+    "cajas": 24,
+    "unds": 2,
+    "n_orden": 0,
+    "timestamp": "2026-12-29T10:31:06.214Z"
   }
 ]
