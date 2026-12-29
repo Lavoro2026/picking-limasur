@@ -1038,5 +1038,21 @@
     "unds": 216,
     "n_orden": 0,
     "timestamp": "2026-12-29T09:32:15.220Z"
+  },
+  {
+    "placa": "D0I718",
+    "familia": "B",
+    "picador": "GALVEZ MESIAS ISMAEL FABRIZIO",
+    "nombre": "GALVEZ MESIAS ISMAEL FABRIZIO",
+    "controlador": "0",
+    "kg": 846.85,
+    "kg_regular": 78.19,
+    "zona": "E",
+    "material": "507331",
+    "denominacion": "CARTAVIO AZUCAR RUBIA X 1 KG X 25 BOL",
+    "cajas": 67,
+    "unds": 178,
+    "n_orden": 0,
+    "timestamp": "2026-12-29T09:36:05.583Z"
   }
 ]
