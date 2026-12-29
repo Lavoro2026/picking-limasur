@@ -1134,5 +1134,21 @@
     "unds": 2,
     "n_orden": 0,
     "timestamp": "2026-12-29T09:39:28.089Z"
+  },
+  {
+    "placa": "AVA931",
+    "familia": "B",
+    "picador": "SANCHEZ ABANTO OSMAR",
+    "nombre": "SANCHEZ ABANTO OSMAR",
+    "controlador": "0",
+    "kg": 9.61,
+    "kg_regular": 3.24,
+    "zona": "F",
+    "material": "1006127",
+    "denominacion": "BONLE UHT CHOCOLATADA 180ML TTSX4-6P",
+    "cajas": 0,
+    "unds": 18,
+    "n_orden": 0,
+    "timestamp": "2026-12-29T09:39:41.441Z"
   }
 ]
