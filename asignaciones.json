@@ -1358,5 +1358,21 @@
     "unds": 23,
     "n_orden": 0,
     "timestamp": "2026-12-29T09:43:45.711Z"
+  },
+  {
+    "placa": "ARZ862",
+    "familia": "B",
+    "picador": "OCAMPO FARFAN FELIX FERNANDO",
+    "nombre": "OCAMPO FARFAN FELIX FERNANDO",
+    "controlador": "0",
+    "kg": 259.02,
+    "kg_regular": 52.31,
+    "zona": "F",
+    "material": "1004553",
+    "denominacion": "GLORIA LECHE CONDENSADA PD90G DOYPACKX24",
+    "cajas": 14,
+    "unds": 180,
+    "n_orden": 0,
+    "timestamp": "2026-12-29T09:44:06.411Z"
   }
 ]
