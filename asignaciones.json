@@ -846,5 +846,21 @@
     "unds": 7,
     "n_orden": 0,
     "timestamp": "2026-12-30T10:48:19.149Z"
+  },
+  {
+    "placa": "CPH810",
+    "familia": "C",
+    "picador": "CHALCO LEON WALTER HUGO",
+    "nombre": "CHALCO LEON WALTER HUGO",
+    "controlador": "0",
+    "kg": 616.8,
+    "kg_regular": 616.8,
+    "zona": "G",
+    "material": "1005275",
+    "denominacion": "SAN MATEO AGUA SIN GAS 2.5L PET X6 UND",
+    "cajas": 40,
+    "unds": 0,
+    "n_orden": 0,
+    "timestamp": "2026-12-30T10:48:29.752Z"
   }
 ]
