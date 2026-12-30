@@ -862,5 +862,21 @@
     "unds": 0,
     "n_orden": 0,
     "timestamp": "2026-12-30T10:48:29.752Z"
+  },
+  {
+    "placa": "D9P934",
+    "familia": "C",
+    "picador": "CHALCO LEON WALTER HUGO",
+    "nombre": "CHALCO LEON WALTER HUGO",
+    "controlador": "0",
+    "kg": 687.82,
+    "kg_regular": 687.82,
+    "zona": "C",
+    "material": "1005247",
+    "denominacion": "TAMPICO REF CITRUS PUNCH 3L PQTX4UND",
+    "cajas": 62,
+    "unds": 11,
+    "n_orden": 0,
+    "timestamp": "2026-12-30T10:48:40.938Z"
   }
 ]
