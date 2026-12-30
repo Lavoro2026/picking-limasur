@@ -126,5 +126,21 @@
     "unds": 218,
     "n_orden": 0,
     "timestamp": "2026-12-30T08:21:13.340Z"
+  },
+  {
+    "placa": "CHX715",
+    "familia": "B",
+    "picador": "GALVEZ MESIAS ISMAEL FABRIZIO",
+    "nombre": "GALVEZ MESIAS ISMAEL FABRIZIO",
+    "controlador": "0",
+    "kg": 316.18,
+    "kg_regular": 43.91,
+    "zona": "B",
+    "material": "1006127",
+    "denominacion": "BONLE UHT CHOCOLATADA 180ML TTSX4-6P",
+    "cajas": 24,
+    "unds": 67,
+    "n_orden": 0,
+    "timestamp": "2026-12-30T08:21:30.840Z"
   }
 ]
