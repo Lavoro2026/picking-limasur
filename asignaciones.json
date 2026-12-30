@@ -2862,5 +2862,21 @@
     "unds": 156,
     "n_orden": 0,
     "timestamp": "2026-12-29T10:54:22.927Z"
+  },
+  {
+    "placa": "A1A899",
+    "familia": "B",
+    "picador": "SANCHEZ ABANTO OSMAR",
+    "nombre": "SANCHEZ ABANTO OSMAR",
+    "controlador": "0",
+    "kg": 109.98,
+    "kg_regular": 0,
+    "zona": "F",
+    "material": "1040085",
+    "denominacion": "GLORIA BEB NARANJ 1.5L TTS CJAX8U",
+    "cajas": 6,
+    "unds": 30,
+    "n_orden": 0,
+    "timestamp": "2026-12-30T01:13:22.311Z"
   }
 ]
