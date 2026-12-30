@@ -606,5 +606,21 @@
     "unds": 12,
     "n_orden": 0,
     "timestamp": "2026-12-30T10:11:55.391Z"
+  },
+  {
+    "placa": "ASM907",
+    "familia": "D",
+    "picador": "GONZALES PACAYA, DANIEL ADRIANO",
+    "nombre": "GONZALES PACAYA, DANIEL ADRIANO",
+    "controlador": "0",
+    "kg": 161.11,
+    "kg_regular": 161.11,
+    "zona": "E",
+    "material": "1004787",
+    "denominacion": "GLORIA BEB.CHICHA MORADA 400MLX16UND PET",
+    "cajas": 12,
+    "unds": 8,
+    "n_orden": 0,
+    "timestamp": "2026-12-30T10:12:03.064Z"
   }
 ]
