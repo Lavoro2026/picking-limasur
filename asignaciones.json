@@ -3054,5 +3054,21 @@
     "unds": 9,
     "n_orden": 0,
     "timestamp": "2026-12-30T02:59:56.629Z"
+  },
+  {
+    "placa": "C1J747",
+    "familia": "C",
+    "picador": "BAZAN CORTEGANA NILO",
+    "nombre": "BAZAN CORTEGANA NILO",
+    "controlador": "0",
+    "kg": 1464.08,
+    "kg_regular": 560.05,
+    "zona": "C",
+    "material": "1004903",
+    "denominacion": "PURA VIDA AGUA DE MESA SIN GAS X 3L",
+    "cajas": 114,
+    "unds": 11,
+    "n_orden": 0,
+    "timestamp": "2026-12-30T03:00:06.220Z"
   }
 ]
