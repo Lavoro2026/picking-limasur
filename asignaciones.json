@@ -734,5 +734,21 @@
     "unds": 218,
     "n_orden": 0,
     "timestamp": "2026-12-30T10:16:46.996Z"
+  },
+  {
+    "placa": "APC840",
+    "familia": "C",
+    "picador": "CHALCO LEON WALTER HUGO",
+    "nombre": "CHALCO LEON WALTER HUGO",
+    "controlador": "0",
+    "kg": 732.98,
+    "kg_regular": 0,
+    "zona": "A",
+    "material": "1005271",
+    "denominacion": "SAN MATEO AGUA SIN GAS PET 600ML X15UND",
+    "cajas": 72,
+    "unds": 14,
+    "n_orden": 0,
+    "timestamp": "2026-12-30T10:46:11.162Z"
   }
 ]
