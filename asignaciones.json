@@ -2878,5 +2878,21 @@
     "unds": 30,
     "n_orden": 0,
     "timestamp": "2026-12-30T01:13:22.311Z"
+  },
+  {
+    "placa": "CPH810",
+    "familia": "B",
+    "picador": "SANCHEZ ABANTO OSMAR",
+    "nombre": "SANCHEZ ABANTO OSMAR",
+    "controlador": "0",
+    "kg": 275.32,
+    "kg_regular": 6.54,
+    "zona": "G",
+    "material": "1050169",
+    "denominacion": "GLORIA UHT LECHE ENTERA TTP X 946 ML",
+    "cajas": 21,
+    "unds": 37,
+    "n_orden": 0,
+    "timestamp": "2026-12-30T01:13:32.033Z"
   }
 ]
