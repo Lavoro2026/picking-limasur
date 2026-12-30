@@ -1214,5 +1214,21 @@
     "unds": 7,
     "n_orden": 0,
     "timestamp": "2026-12-30T10:55:29.126Z"
+  },
+  {
+    "placa": "D4R705",
+    "familia": "C",
+    "picador": "HUAMAN CHAVEZ PERCY EDWIN",
+    "nombre": "HUAMAN CHAVEZ PERCY EDWIN",
+    "controlador": "0",
+    "kg": 1358.81,
+    "kg_regular": 372.57,
+    "zona": "E",
+    "material": "1005247",
+    "denominacion": "TAMPICO REF CITRUS PUNCH 3L PQTX4UND",
+    "cajas": 124,
+    "unds": 3,
+    "n_orden": 0,
+    "timestamp": "2026-12-30T10:55:56.761Z"
   }
 ]
