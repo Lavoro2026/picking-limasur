@@ -1182,5 +1182,21 @@
     "unds": 12,
     "n_orden": 0,
     "timestamp": "2026-12-30T10:54:08.668Z"
+  },
+  {
+    "placa": "F7B746",
+    "familia": "C",
+    "picador": "HUAMAN CHAVEZ PERCY EDWIN",
+    "nombre": "HUAMAN CHAVEZ PERCY EDWIN",
+    "controlador": "0",
+    "kg": 1419.79,
+    "kg_regular": 1419.79,
+    "zona": "F",
+    "material": "1004903",
+    "denominacion": "PURA VIDA AGUA DE MESA SIN GAS X 3L",
+    "cajas": 111,
+    "unds": 3,
+    "n_orden": 0,
+    "timestamp": "2026-12-30T10:54:39.780Z"
   }
 ]
