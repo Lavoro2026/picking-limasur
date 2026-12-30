@@ -958,5 +958,21 @@
     "unds": 7,
     "n_orden": 0,
     "timestamp": "2026-12-30T10:49:25.718Z"
+  },
+  {
+    "placa": "CMX715",
+    "familia": "C",
+    "picador": "ACEVEDO LEUYACC JHOSTIN FABIAN",
+    "nombre": "ACEVEDO LEUYACC JHOSTIN FABIAN",
+    "controlador": "0",
+    "kg": 652.71,
+    "kg_regular": 652.71,
+    "zona": "A",
+    "material": "1005247",
+    "denominacion": "TAMPICO REF CITRUS PUNCH 3L PQTX4UND",
+    "cajas": 63,
+    "unds": 2,
+    "n_orden": 0,
+    "timestamp": "2026-12-30T10:49:42.201Z"
   }
 ]
