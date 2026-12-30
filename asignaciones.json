@@ -686,5 +686,21 @@
     "unds": 216,
     "n_orden": 0,
     "timestamp": "2026-12-30T10:16:18.115Z"
+  },
+  {
+    "placa": "C5G823",
+    "familia": "B",
+    "picador": "OCAMPO FARFAN FELIX FERNANDO",
+    "nombre": "OCAMPO FARFAN FELIX FERNANDO",
+    "controlador": "0",
+    "kg": 416.04,
+    "kg_regular": 49.94,
+    "zona": "D",
+    "material": "1989",
+    "denominacion": "GLORIA LECHE ENT POLVO X 96 G SCH EXH",
+    "cajas": 31,
+    "unds": 134,
+    "n_orden": 0,
+    "timestamp": "2026-12-30T10:16:26.859Z"
   }
 ]
