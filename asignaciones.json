@@ -2942,5 +2942,21 @@
     "unds": 9,
     "n_orden": 0,
     "timestamp": "2026-12-30T02:59:14.707Z"
+  },
+  {
+    "placa": "ANE848",
+    "familia": "C",
+    "picador": "BAZAN CORTEGANA NILO",
+    "nombre": "BAZAN CORTEGANA NILO",
+    "controlador": "0",
+    "kg": 1154.16,
+    "kg_regular": 262.37,
+    "zona": "F",
+    "material": "1005247",
+    "denominacion": "TAMPICO REF CITRUS PUNCH 3L PQTX4UND",
+    "cajas": 82,
+    "unds": 11,
+    "n_orden": 0,
+    "timestamp": "2026-12-30T02:59:20.699Z"
   }
 ]
