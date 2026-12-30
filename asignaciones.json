@@ -1662,5 +1662,21 @@
     "unds": 205,
     "n_orden": 0,
     "timestamp": "2026-12-30T11:59:22.539Z"
+  },
+  {
+    "placa": "F7X829",
+    "familia": "B",
+    "picador": "SANCHEZ ABANTO OSMAR",
+    "nombre": "SANCHEZ ABANTO OSMAR",
+    "controlador": "0",
+    "kg": 545.66,
+    "kg_regular": 67.4,
+    "zona": "F",
+    "material": "1001507",
+    "denominacion": "BONLÉ CHOCOLATADA UHT X800 ML X12U BOLSA",
+    "cajas": 39,
+    "unds": 169,
+    "n_orden": 0,
+    "timestamp": "2026-12-30T11:59:31.833Z"
   }
 ]
