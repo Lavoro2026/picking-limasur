@@ -574,5 +574,21 @@
     "unds": 290,
     "n_orden": 0,
     "timestamp": "2026-12-30T09:24:35.012Z"
+  },
+  {
+    "placa": "BKV855",
+    "familia": "D",
+    "picador": "GONZALES PACAYA, DANIEL ADRIANO",
+    "nombre": "GONZALES PACAYA, DANIEL ADRIANO",
+    "controlador": "0",
+    "kg": 522.03,
+    "kg_regular": 522.03,
+    "zona": "D",
+    "material": "1005957",
+    "denominacion": "SHAKE UHT CAPUCCINO 320 ML BOT PR",
+    "cajas": 38,
+    "unds": 7,
+    "n_orden": 0,
+    "timestamp": "2026-12-30T10:11:49.161Z"
   }
 ]
