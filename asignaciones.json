@@ -558,5 +558,21 @@
     "unds": 18,
     "n_orden": 0,
     "timestamp": "2026-12-31T10:52:18.121Z"
+  },
+  {
+    "placa": "D2H719",
+    "familia": "D",
+    "picador": "GONZALES PACAYA, DANIEL ADRIANO",
+    "nombre": "GONZALES PACAYA, DANIEL ADRIANO",
+    "controlador": "0",
+    "kg": 107.2,
+    "kg_regular": 107.2,
+    "zona": "E",
+    "material": "1050243",
+    "denominacion": "ARUBA REFR. RED PUNCH 400MLX12U",
+    "cajas": 13,
+    "unds": 6,
+    "n_orden": 0,
+    "timestamp": "2026-12-31T10:52:27.537Z"
   }
 ]
