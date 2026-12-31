@@ -1022,5 +1022,21 @@
     "unds": 23,
     "n_orden": 0,
     "timestamp": "2026-12-31T12:00:17.042Z"
+  },
+  {
+    "placa": "AJV927",
+    "familia": "D",
+    "picador": "VASQUEZ LIÑAN LUIS MANUEL",
+    "nombre": "VASQUEZ LIÑAN LUIS MANUEL",
+    "controlador": "0",
+    "kg": 202.56,
+    "kg_regular": 202.56,
+    "zona": "F",
+    "material": "1050243",
+    "denominacion": "ARUBA REFR. RED PUNCH 400MLX12U",
+    "cajas": 40,
+    "unds": 0,
+    "n_orden": 0,
+    "timestamp": "2026-12-31T12:00:31.330Z"
   }
 ]
