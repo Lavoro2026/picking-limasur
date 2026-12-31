@@ -1646,5 +1646,21 @@
     "unds": 196,
     "n_orden": 0,
     "timestamp": "2026-12-31T13:18:52.575Z"
+  },
+  {
+    "placa": "AVA931",
+    "familia": "B",
+    "picador": "SANCHEZ ABANTO OSMAR",
+    "nombre": "SANCHEZ ABANTO OSMAR",
+    "controlador": "0",
+    "kg": 235.66,
+    "kg_regular": 24.43,
+    "zona": "F",
+    "material": "1004553",
+    "denominacion": "GLORIA LECHE CONDENSADA PD90G DOYPACKX24",
+    "cajas": 14,
+    "unds": 108,
+    "n_orden": 0,
+    "timestamp": "2026-12-31T13:19:04.689Z"
   }
 ]
