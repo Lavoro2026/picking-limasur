@@ -190,5 +190,21 @@
     "unds": 0,
     "n_orden": 0,
     "timestamp": "2026-12-31T10:16:34.415Z"
+  },
+  {
+    "placa": "AWH909",
+    "familia": "C",
+    "picador": "GALVEZ MESIAS ISMAEL FABRIZIO",
+    "nombre": "GALVEZ MESIAS ISMAEL FABRIZIO",
+    "controlador": "0",
+    "kg": 307.36,
+    "kg_regular": 307.36,
+    "zona": "E",
+    "material": "1004903",
+    "denominacion": "PURA VIDA AGUA DE MESA SIN GAS X 3L",
+    "cajas": 27,
+    "unds": 5,
+    "n_orden": 0,
+    "timestamp": "2026-12-31T10:16:44.440Z"
   }
 ]
