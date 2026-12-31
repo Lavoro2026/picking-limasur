@@ -1134,5 +1134,21 @@
     "unds": 250,
     "n_orden": 0,
     "timestamp": "2026-12-31T13:15:30.138Z"
+  },
+  {
+    "placa": "CPH810",
+    "familia": "B",
+    "picador": "SANCHEZ ABANTO OSMAR",
+    "nombre": "SANCHEZ ABANTO OSMAR",
+    "controlador": "0",
+    "kg": 373.47,
+    "kg_regular": 96.65,
+    "zona": "G",
+    "material": "537991",
+    "denominacion": "GLORIA MERMELADA 90GR PQTX12 FRESA",
+    "cajas": 37,
+    "unds": 33,
+    "n_orden": 0,
+    "timestamp": "2026-12-31T13:15:36.557Z"
   }
 ]
