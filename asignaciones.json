@@ -222,5 +222,21 @@
     "unds": 9,
     "n_orden": 0,
     "timestamp": "2026-12-31T10:17:05.884Z"
+  },
+  {
+    "placa": "AMQ791",
+    "familia": "C",
+    "picador": "CASTILLO TINUCO ALEJANDRO",
+    "nombre": "CASTILLO TINUCO ALEJANDRO",
+    "controlador": "0",
+    "kg": 1886.26,
+    "kg_regular": 239.19,
+    "zona": "B",
+    "material": "1004903",
+    "denominacion": "PURA VIDA AGUA DE MESA SIN GAS X 3L",
+    "cajas": 154,
+    "unds": 8,
+    "n_orden": 0,
+    "timestamp": "2026-12-31T10:19:34.469Z"
   }
 ]
