@@ -94,5 +94,21 @@
     "unds": 22,
     "n_orden": 0,
     "timestamp": "2026-12-31T09:07:46.256Z"
+  },
+  {
+    "placa": "D1V932",
+    "familia": "D",
+    "picador": "GONZALES PACAYA, DANIEL ADRIANO",
+    "nombre": "GONZALES PACAYA, DANIEL ADRIANO",
+    "controlador": "0",
+    "kg": 100.78,
+    "kg_regular": 100.78,
+    "zona": "B",
+    "material": "1005255",
+    "denominacion": "ARUBA REFRESCO CITRUS PUNCH 600 MLX6U",
+    "cajas": 6,
+    "unds": 4,
+    "n_orden": 0,
+    "timestamp": "2026-12-31T09:07:57.503Z"
   }
 ]
