@@ -910,5 +910,21 @@
     "unds": 22,
     "n_orden": 0,
     "timestamp": "2026-12-31T11:58:33.869Z"
+  },
+  {
+    "placa": "B0V924",
+    "familia": "D",
+    "picador": "VASQUEZ LIÑAN LUIS MANUEL",
+    "nombre": "VASQUEZ LIÑAN LUIS MANUEL",
+    "controlador": "0",
+    "kg": 239.23,
+    "kg_regular": 239.23,
+    "zona": "B",
+    "material": "1004919",
+    "denominacion": "AGUA PURA VIDA CAJA 20L",
+    "cajas": 13,
+    "unds": 0,
+    "n_orden": 0,
+    "timestamp": "2026-12-31T11:58:50.749Z"
   }
 ]
