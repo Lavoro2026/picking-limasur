@@ -846,5 +846,21 @@
     "unds": 6,
     "n_orden": 0,
     "timestamp": "2026-12-31T11:26:01.696Z"
+  },
+  {
+    "placa": "D9P934",
+    "familia": "D",
+    "picador": "ALBINO TITO ANDREW ABDUL",
+    "nombre": "ALBINO TITO ANDREW ABDUL",
+    "controlador": "0",
+    "kg": 264.95,
+    "kg_regular": 264.95,
+    "zona": "F",
+    "material": "1005927",
+    "denominacion": "SHAKE UHT MOCACCINO 320 ML BOT PR",
+    "cajas": 21,
+    "unds": 12,
+    "n_orden": 0,
+    "timestamp": "2026-12-31T11:26:10.803Z"
   }
 ]
