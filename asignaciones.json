@@ -1198,5 +1198,21 @@
     "unds": 235,
     "n_orden": 0,
     "timestamp": "2026-12-31T13:15:55.584Z"
+  },
+  {
+    "placa": "APC840",
+    "familia": "B",
+    "picador": "SANCHEZ ABANTO OSMAR",
+    "nombre": "SANCHEZ ABANTO OSMAR",
+    "controlador": "0",
+    "kg": 360.48,
+    "kg_regular": 71.13,
+    "zona": "E",
+    "material": "537996",
+    "denominacion": "GLORIA MERMELADA FRESA 310GR POTEX12U",
+    "cajas": 25,
+    "unds": 80,
+    "n_orden": 0,
+    "timestamp": "2026-12-31T13:16:03.418Z"
   }
 ]
