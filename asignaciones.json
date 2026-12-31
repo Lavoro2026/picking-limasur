@@ -110,5 +110,21 @@
     "unds": 4,
     "n_orden": 0,
     "timestamp": "2026-12-31T09:07:57.503Z"
+  },
+  {
+    "placa": "ACX716",
+    "familia": "C",
+    "picador": "GALVEZ MESIAS ISMAEL FABRIZIO",
+    "nombre": "GALVEZ MESIAS ISMAEL FABRIZIO",
+    "controlador": "0",
+    "kg": 1932.76,
+    "kg_regular": 483.83,
+    "zona": "C",
+    "material": "1004903",
+    "denominacion": "PURA VIDA AGUA DE MESA SIN GAS X 3L",
+    "cajas": 157,
+    "unds": 9,
+    "n_orden": 0,
+    "timestamp": "2026-12-31T09:16:26.853Z"
   }
 ]
