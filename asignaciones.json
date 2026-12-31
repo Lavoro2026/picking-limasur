@@ -142,5 +142,21 @@
     "unds": 9,
     "n_orden": 0,
     "timestamp": "2026-12-31T09:44:50.890Z"
+  },
+  {
+    "placa": "C2B801",
+    "familia": "C",
+    "picador": "CORDOVA QUISPE ISAC PLACIDO",
+    "nombre": "CORDOVA QUISPE ISAC PLACIDO",
+    "controlador": "0",
+    "kg": 1350.74,
+    "kg_regular": 345.74,
+    "zona": "C",
+    "material": "1004903",
+    "denominacion": "PURA VIDA AGUA DE MESA SIN GAS X 3L",
+    "cajas": 128,
+    "unds": 0,
+    "n_orden": 0,
+    "timestamp": "2026-12-31T09:45:19.097Z"
   }
 ]
