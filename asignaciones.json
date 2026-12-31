@@ -1070,5 +1070,21 @@
     "unds": 46,
     "n_orden": 0,
     "timestamp": "2026-12-31T12:01:33.745Z"
+  },
+  {
+    "placa": "CPH810",
+    "familia": "D",
+    "picador": "BAUTISTA ORTIZ JUAN JOSE",
+    "nombre": "BAUTISTA ORTIZ JUAN JOSE",
+    "controlador": "0",
+    "kg": 189.42,
+    "kg_regular": 189.42,
+    "zona": "G",
+    "material": "1004919",
+    "denominacion": "AGUA PURA VIDA CAJA 20L",
+    "cajas": 9,
+    "unds": 0,
+    "n_orden": 0,
+    "timestamp": "2026-12-31T12:01:57.123Z"
   }
 ]
