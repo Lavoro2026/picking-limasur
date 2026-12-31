@@ -1342,5 +1342,21 @@
     "unds": 163,
     "n_orden": 0,
     "timestamp": "2026-12-31T13:16:55.290Z"
+  },
+  {
+    "placa": "ANI940",
+    "familia": "B",
+    "picador": "SANCHEZ ABANTO OSMAR",
+    "nombre": "SANCHEZ ABANTO OSMAR",
+    "controlador": "0",
+    "kg": 896.48,
+    "kg_regular": 40.54,
+    "zona": "D",
+    "material": "1006123",
+    "denominacion": "CHICOLAC UHT CHOCOLATE 180ML TTSX25 4-6P",
+    "cajas": 75,
+    "unds": 141,
+    "n_orden": 0,
+    "timestamp": "2026-12-31T13:17:01.323Z"
   }
 ]
