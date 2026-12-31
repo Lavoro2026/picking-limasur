@@ -1486,5 +1486,21 @@
     "unds": 199,
     "n_orden": 0,
     "timestamp": "2026-12-31T13:17:51.020Z"
+  },
+  {
+    "placa": "D1V932",
+    "familia": "B",
+    "picador": "SANCHEZ ABANTO OSMAR",
+    "nombre": "SANCHEZ ABANTO OSMAR",
+    "controlador": "0",
+    "kg": 282.99,
+    "kg_regular": 48.07,
+    "zona": "B",
+    "material": "507337",
+    "denominacion": "CARTAVIO AZUCAR BLANCA X 1 KG X 25 BOL",
+    "cajas": 20,
+    "unds": 133,
+    "n_orden": 0,
+    "timestamp": "2026-12-31T13:17:58.265Z"
   }
 ]
