@@ -478,5 +478,21 @@
     "unds": 185,
     "n_orden": 0,
     "timestamp": "2027-01-02T09:28:13.434Z"
+  },
+  {
+    "placa": "ATP870",
+    "familia": "B",
+    "picador": "RAMOS MARTINEZ, JEREMY JHAIR",
+    "nombre": "RAMOS MARTINEZ, JEREMY JHAIR",
+    "controlador": "0",
+    "kg": 198.41,
+    "kg_regular": 16.23,
+    "zona": "B",
+    "material": "3757",
+    "denominacion": "GLO L CONDENSADA PD 1.2KG DOYPACK X 8UND",
+    "cajas": 15,
+    "unds": 17,
+    "n_orden": 0,
+    "timestamp": "2027-01-02T09:28:27.947Z"
   }
 ]
