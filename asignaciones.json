@@ -494,5 +494,21 @@
     "unds": 17,
     "n_orden": 0,
     "timestamp": "2027-01-02T09:28:27.947Z"
+  },
+  {
+    "placa": "ASA790",
+    "familia": "B",
+    "picador": "RAMOS MARTINEZ, JEREMY JHAIR",
+    "nombre": "RAMOS MARTINEZ, JEREMY JHAIR",
+    "controlador": "0",
+    "kg": 161.82,
+    "kg_regular": 36.87,
+    "zona": "B",
+    "material": "1004553",
+    "denominacion": "GLORIA LECHE CONDENSADA PD90G DOYPACKX24",
+    "cajas": 9,
+    "unds": 147,
+    "n_orden": 0,
+    "timestamp": "2027-01-02T09:28:37.116Z"
   }
 ]
