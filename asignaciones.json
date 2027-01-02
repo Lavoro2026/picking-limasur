@@ -126,5 +126,21 @@
     "unds": 142,
     "n_orden": 0,
     "timestamp": "2027-01-02T07:27:36.341Z"
+  },
+  {
+    "placa": "AMQ791",
+    "familia": "B",
+    "picador": "OCAMPO FARFAN FELIX FERNANDO",
+    "nombre": "OCAMPO FARFAN FELIX FERNANDO",
+    "controlador": "0",
+    "kg": 180.68,
+    "kg_regular": 43.42,
+    "zona": "B",
+    "material": "507327",
+    "denominacion": "CARTAVIO AZUCAR RUBIA X 5 KG BOLSA",
+    "cajas": 10,
+    "unds": 123,
+    "n_orden": 0,
+    "timestamp": "2027-01-02T07:27:45.447Z"
   }
 ]
