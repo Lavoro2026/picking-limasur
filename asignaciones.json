@@ -430,5 +430,21 @@
     "unds": 4,
     "n_orden": 0,
     "timestamp": "2027-01-02T08:58:11.693Z"
+  },
+  {
+    "placa": "APB825",
+    "familia": "B",
+    "picador": "RAMOS MARTINEZ, JEREMY JHAIR",
+    "nombre": "RAMOS MARTINEZ, JEREMY JHAIR",
+    "controlador": "0",
+    "kg": 236.24,
+    "kg_regular": 24.81,
+    "zona": "A",
+    "material": "507331",
+    "denominacion": "CARTAVIO AZUCAR RUBIA X 1 KG X 25 BOL",
+    "cajas": 15,
+    "unds": 79,
+    "n_orden": 0,
+    "timestamp": "2027-01-02T09:27:52.030Z"
   }
 ]
