@@ -526,5 +526,21 @@
     "unds": 222,
     "n_orden": 0,
     "timestamp": "2027-01-02T09:28:44.304Z"
+  },
+  {
+    "placa": "A5K897",
+    "familia": "B",
+    "picador": "RAMOS MARTINEZ, JEREMY JHAIR",
+    "nombre": "RAMOS MARTINEZ, JEREMY JHAIR",
+    "controlador": "0",
+    "kg": 631.93,
+    "kg_regular": 132.69,
+    "zona": "C",
+    "material": "1007119",
+    "denominacion": "GLORIA PANETON BOLSAX900GRX6UND NAVIDAD",
+    "cajas": 44,
+    "unds": 253,
+    "n_orden": 0,
+    "timestamp": "2027-01-02T09:28:55.683Z"
   }
 ]
