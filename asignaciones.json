@@ -254,5 +254,21 @@
     "unds": 134,
     "n_orden": 0,
     "timestamp": "2027-01-02T08:41:24.133Z"
+  },
+  {
+    "placa": "C5R934",
+    "familia": "B",
+    "picador": "CASTILLO TINUCO ALEJANDRO",
+    "nombre": "CASTILLO TINUCO ALEJANDRO",
+    "controlador": "0",
+    "kg": 390.93,
+    "kg_regular": 72.33,
+    "zona": "D",
+    "material": "3759",
+    "denominacion": "GLORIA LECHE CONDENSADA PD 200GR DOYPACK",
+    "cajas": 24,
+    "unds": 210,
+    "n_orden": 0,
+    "timestamp": "2027-01-02T08:43:21.102Z"
   }
 ]
