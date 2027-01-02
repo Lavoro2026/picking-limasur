@@ -590,5 +590,21 @@
     "unds": 144,
     "n_orden": 0,
     "timestamp": "2027-01-02T09:29:37.510Z"
+  },
+  {
+    "placa": "AZG758",
+    "familia": "B",
+    "picador": "RAMOS MARTINEZ, JEREMY JHAIR",
+    "nombre": "RAMOS MARTINEZ, JEREMY JHAIR",
+    "controlador": "0",
+    "kg": 332.58,
+    "kg_regular": 73.11,
+    "zona": "D",
+    "material": "3759",
+    "denominacion": "GLORIA LECHE CONDENSADA PD 200GR DOYPACK",
+    "cajas": 24,
+    "unds": 166,
+    "n_orden": 0,
+    "timestamp": "2027-01-02T09:29:47.881Z"
   }
 ]
