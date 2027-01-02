@@ -286,5 +286,21 @@
     "unds": 215,
     "n_orden": 0,
     "timestamp": "2027-01-02T08:43:30.158Z"
+  },
+  {
+    "placa": "APC840",
+    "familia": "B",
+    "picador": "CASTILLO TINUCO ALEJANDRO",
+    "nombre": "CASTILLO TINUCO ALEJANDRO",
+    "controlador": "0",
+    "kg": 291.33,
+    "kg_regular": 88.66,
+    "zona": "C",
+    "material": "507331",
+    "denominacion": "CARTAVIO AZUCAR RUBIA X 1 KG X 25 BOL",
+    "cajas": 16,
+    "unds": 165,
+    "n_orden": 0,
+    "timestamp": "2027-01-02T08:43:40.951Z"
   }
 ]
