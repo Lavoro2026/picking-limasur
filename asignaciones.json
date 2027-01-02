@@ -638,5 +638,21 @@
     "unds": 22,
     "n_orden": 0,
     "timestamp": "2027-01-02T10:08:45.850Z"
+  },
+  {
+    "placa": "C1J747",
+    "familia": "D",
+    "picador": "VASQUEZ LIÑAN LUIS MANUEL",
+    "nombre": "VASQUEZ LIÑAN LUIS MANUEL",
+    "controlador": "0",
+    "kg": 117.68,
+    "kg_regular": 117.68,
+    "zona": "A",
+    "material": "1005261",
+    "denominacion": "ARUBA REFRESCO GRANADILLA PUNCH 600 MLX6",
+    "cajas": 18,
+    "unds": 14,
+    "n_orden": 0,
+    "timestamp": "2027-01-02T10:08:59.097Z"
   }
 ]
