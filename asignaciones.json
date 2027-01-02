@@ -670,5 +670,21 @@
     "unds": 36,
     "n_orden": 0,
     "timestamp": "2027-01-02T10:09:17.395Z"
+  },
+  {
+    "placa": "C3Q769",
+    "familia": "D",
+    "picador": "VASQUEZ LIÑAN LUIS MANUEL",
+    "nombre": "VASQUEZ LIÑAN LUIS MANUEL",
+    "controlador": "0",
+    "kg": 151.06,
+    "kg_regular": 151.06,
+    "zona": "B",
+    "material": "1004787",
+    "denominacion": "GLORIA BEB.CHICHA MORADA 400MLX16UND PET",
+    "cajas": 17,
+    "unds": 36,
+    "n_orden": 0,
+    "timestamp": "2027-01-02T10:09:30.271Z"
   }
 ]
